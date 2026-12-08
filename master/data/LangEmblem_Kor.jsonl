@@ -1,5 +1,6 @@
 {"id":"la-emblem-birthday-chr-00005-260810","data":{"id":"la-emblem-birthday-chr-00005-260810","text":"아카이 하아토 생일 2026"}}
 {"id":"la-emblem-birthday-chr-00006-261005","data":{"id":"la-emblem-birthday-chr-00006-261005","text":"시라카미 후부키 생일 2026"}}
+{"id":"la-emblem-birthday-chr-00010-261213","data":{"id":"la-emblem-birthday-chr-00010-261213","text":"나키리 아야메 생일 2026"}}
 {"id":"la-emblem-birthday-chr-00014-260820","data":{"id":"la-emblem-birthday-chr-00014-260820","text":"2026 오오카미 미오 생일"}}
 {"id":"la-emblem-birthday-chr-00017-261001","data":{"id":"la-emblem-birthday-chr-00017-261001","text":"이누가미 코로네 생일 2026"}}
 {"id":"la-emblem-birthday-chr-00022-261124","data":{"id":"la-emblem-birthday-chr-00022-261124","text":"시로가네 노엘 생일 2026"}}
@@ -12,6 +13,7 @@
 {"id":"la-emblem-birthday-chr-03006-260909","data":{"id":"la-emblem-birthday-chr-03006-260909","text":"2026 파볼리아 레이네 생일"}}
 {"id":"la-emblem-birthday-chr-03007-261107","data":{"id":"la-emblem-birthday-chr-03007-261107","text":"베스티아 제타 생일 2026"}}
 {"id":"la-emblem-birthday-chr-03008-260830","data":{"id":"la-emblem-birthday-chr-03008-260830","text":"카엘라 코발스키아 생일 2026"}}
+{"id":"la-emblem-birthday-chr-03009-261212","data":{"id":"la-emblem-birthday-chr-03009-261212","text":"코보 카나에루 생일 2026"}}
 {"id":"la-emblem-birthday-chr-04015-261121","data":{"id":"la-emblem-birthday-chr-04015-261121","text":"네리사 레이븐크로프트 생일 2026"}}
 {"id":"la-emblem-chr-best_score_rating_00001-1000","data":{"id":"la-emblem-chr-best_score_rating_00001-1000","text":"토키노 소라 베스트 스코어 1000"}}
 {"id":"la-emblem-chr-best_score_rating_00001-1500","data":{"id":"la-emblem-chr-best_score_rating_00001-1500","text":"토키노 소라 베스트 스코어 1500"}}
@@ -756,6 +758,8 @@
 {"id":"la-emblem-live-music_ex_full-combo-count-01","data":{"id":"la-emblem-live-music_ex_full-combo-count-01","text":"Full Combo EXPERT 100"}}
 {"id":"la-emblem-live-music_full_combo_count-01","data":{"id":"la-emblem-live-music_full_combo_count-01","text":"Full Combo 100"}}
 {"id":"la-emblem-live-mvp_count-01","data":{"id":"la-emblem-live-mvp_count-01","text":"MVP"}}
+{"id":"la-emblem-live_tower-default-100","data":{"id":"la-emblem-live_tower-default-100","text":"챌린지 라이브 STAGE 100 CLEAR"}}
+{"id":"la-emblem-live_tower-default-50","data":{"id":"la-emblem-live_tower-default-50","text":"챌린지 라이브 STAGE 50 CLEAR"}}
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-001-chapter-01-bronze","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-001-chapter-01-bronze","text":"Bronze"}}
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-001-chapter-01-diamond","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-001-chapter-01-diamond","text":"Diamond"}}
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-001-chapter-01-dream","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-001-chapter-01-dream","text":"Dream"}}
@@ -780,6 +784,12 @@
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-008-chapter-01-gold","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-008-chapter-01-gold","text":"Gold"}}
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-008-chapter-01-platinum","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-008-chapter-01-platinum","text":"Platinum"}}
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-008-chapter-01-silver","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-008-chapter-01-silver","text":"Silver"}}
+{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-bronze","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-bronze","text":"Bronze"}}
+{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-diamond","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-diamond","text":"Diamond"}}
+{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-dream","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-dream","text":"Dream"}}
+{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-gold","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-gold","text":"Gold"}}
+{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-platinum","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-platinum","text":"Platinum"}}
+{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-silver","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-silver","text":"Silver"}}
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-bronze","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-bronze","text":"Bronze"}}
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-diamond","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-diamond","text":"Diamond"}}
 {"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-dream","data":{"id":"la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-dream","text":"Dream"}}
@@ -903,6 +913,9 @@
 {"id":"la-emblem-mini_game-jump_rope-01","data":{"id":"la-emblem-mini_game-jump_rope-01","text":"줄넘기"}}
 {"id":"la-emblem-mini_game-jump_rope-02","data":{"id":"la-emblem-mini_game-jump_rope-02","text":"줄넘기 우수자"}}
 {"id":"la-emblem-mini_game-jump_rope-03","data":{"id":"la-emblem-mini_game-jump_rope-03","text":"킹 오브 로프"}}
+{"id":"la-emblem-mini_game-shogi-01","data":{"id":"la-emblem-mini_game-shogi-01","text":"둥실둥실 파이트"}}
+{"id":"la-emblem-mini_game-shogi-02","data":{"id":"la-emblem-mini_game-shogi-02","text":"흠뻑 퀸"}}
+{"id":"la-emblem-mini_game-shogi-03","data":{"id":"la-emblem-mini_game-shogi-03","text":"킹 오브 둥실둥실 파이트"}}
 {"id":"la-emblem-mini_game-splash_ball-01","data":{"id":"la-emblem-mini_game-splash_ball-01","text":"스플래시 볼"}}
 {"id":"la-emblem-mini_game-splash_ball-02","data":{"id":"la-emblem-mini_game-splash_ball-02","text":"스플래시 볼 마스터"}}
 {"id":"la-emblem-mini_game-splash_ball-03","data":{"id":"la-emblem-mini_game-splash_ball-03","text":"킹 오브 스플래시 볼"}}
@@ -1116,6 +1129,54 @@
 {"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-009-chapter-01-m0550-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-009-chapter-01-m0550-gold","text":"Gold"}}
 {"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-009-chapter-01-m0550-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-009-chapter-01-m0550-platinum","text":"Platinum"}}
 {"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-009-chapter-01-m0550-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-009-chapter-01-m0550-silver","text":"Silver"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-bronze","text":"Bronze"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-diamond","text":"Diamond"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-dream","text":"Dream"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-gold","text":"Gold"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-platinum","text":"Platinum"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0405-silver","text":"Silver"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-bronze","text":"Bronze"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-diamond","text":"Diamond"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-dream","text":"Dream"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-gold","text":"Gold"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-platinum","text":"Platinum"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0407-silver","text":"Silver"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-bronze","text":"Bronze"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-diamond","text":"Diamond"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-dream","text":"Dream"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-gold","text":"Gold"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-platinum","text":"Platinum"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0408-silver","text":"Silver"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-bronze","text":"Bronze"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-diamond","text":"Diamond"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-dream","text":"Dream"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-gold","text":"Gold"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-platinum","text":"Platinum"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0409-silver","text":"Silver"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-bronze","text":"Bronze"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-diamond","text":"Diamond"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-dream","text":"Dream"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-gold","text":"Gold"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-platinum","text":"Platinum"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-010-chapter-01-m0462-silver","text":"Silver"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-bronze","text":"Bronze"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-diamond","text":"Diamond"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-dream","text":"Dream"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-gold","text":"Gold"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-platinum","text":"Platinum"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-silver","text":"Silver"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-bronze","text":"Bronze"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-diamond","text":"Diamond"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-dream","text":"Dream"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-gold","text":"Gold"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-platinum","text":"Platinum"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-silver","text":"Silver"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-bronze","text":"Bronze"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-diamond","text":"Diamond"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-dream","text":"Dream"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-gold","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-gold","text":"Gold"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-platinum","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-platinum","text":"Platinum"}}
+{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-silver","text":"Silver"}}
 {"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-m0334-bronze","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-m0334-bronze","text":"Bronze"}}
 {"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-m0334-diamond","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-m0334-diamond","text":"Diamond"}}
 {"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-m0334-dream","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-m0334-dream","text":"Dream"}}
@@ -1226,6 +1287,7 @@
 {"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-004-chapter-05-m0386-silver","data":{"id":"la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-004-chapter-05-m0386-silver","text":"Silver"}}
 {"id":"la-emblem-park-area-a03-fishing-01","data":{"id":"la-emblem-park-area-a03-fishing-01","text":"낚시 견습생"}}
 {"id":"la-emblem-park-area-a03-fishing-02","data":{"id":"la-emblem-park-area-a03-fishing-02","text":"낚시 달인"}}
+{"id":"la-emblem-park-area-a03-fishing-03","data":{"id":"la-emblem-park-area-a03-fishing-03","text":"낚시 명인"}}
 {"id":"la-emblem-park-area_a01-01","data":{"id":"la-emblem-park-area_a01-01","text":"하모니 가든"}}
 {"id":"la-emblem-park-area_a02-01","data":{"id":"la-emblem-park-area_a02-01","text":"메가 스피어"}}
 {"id":"la-emblem-park-area_a03-01","data":{"id":"la-emblem-park-area_a03-01","text":"소다팝 라군"}}
@@ -1261,3 +1323,9 @@
 {"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-009-chapter-01-gold","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-009-chapter-01-gold","text":"Gold"}}
 {"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-009-chapter-01-platinum","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-009-chapter-01-platinum","text":"Platinum"}}
 {"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-009-chapter-01-silver","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-009-chapter-01-silver","text":"Silver"}}
+{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-bronze","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-bronze","text":"Bronze"}}
+{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-diamond","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-diamond","text":"Diamond"}}
+{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-dream","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-dream","text":"Dream"}}
+{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-gold","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-gold","text":"Gold"}}
+{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-platinum","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-platinum","text":"Platinum"}}
+{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-silver","data":{"id":"la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-silver","text":"Silver"}}

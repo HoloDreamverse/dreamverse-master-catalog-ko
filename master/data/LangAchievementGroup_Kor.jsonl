@@ -5,6 +5,7 @@
 {"id":"la-achievement_grp-hidden-mission","data":{"id":"la-achievement_grp-hidden-mission","text":"-"}}
 {"id":"la-achievement_grp-item","data":{"id":"la-achievement_grp-item","text":"아이템"}}
 {"id":"la-achievement_grp-live_clear","data":{"id":"la-achievement_grp-live_clear","text":"라이브"}}
+{"id":"la-achievement_grp-live_tower","data":{"id":"la-achievement_grp-live_tower","text":"챌린지 라이브"}}
 {"id":"la-achievement_grp-login","data":{"id":"la-achievement_grp-login","text":"로그인"}}
 {"id":"la-achievement_grp-lost_item","data":{"id":"la-achievement_grp-lost_item","text":"비밀 트레저"}}
 {"id":"la-achievement_grp-memory","data":{"id":"la-achievement_grp-memory","text":"메모리"}}
@@ -13,6 +14,7 @@
 {"id":"la-achievement_grp-minigame_cooking","data":{"id":"la-achievement_grp-minigame_cooking","text":"모아 쿠킹"}}
 {"id":"la-achievement_grp-minigame_holocard","data":{"id":"la-achievement_grp-minigame_holocard","text":"포카장!"}}
 {"id":"la-achievement_grp-minigame_rope","data":{"id":"la-achievement_grp-minigame_rope","text":"줄넘기"}}
+{"id":"la-achievement_grp-minigame_shogi","data":{"id":"la-achievement_grp-minigame_shogi","text":"둥실둥실 파이트"}}
 {"id":"la-achievement_grp-minigame_splashball","data":{"id":"la-achievement_grp-minigame_splashball","text":"스플래시 볼"}}
 {"id":"la-achievement_grp-music","data":{"id":"la-achievement_grp-music","text":"악곡"}}
 {"id":"la-achievement_grp-photograph","data":{"id":"la-achievement_grp-photograph","text":"촬영"}}

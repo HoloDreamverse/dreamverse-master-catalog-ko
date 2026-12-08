@@ -43,6 +43,7 @@
 {"id":"la-cos-00015-nrml-0003-00","data":{"id":"la-cos-00015-nrml-0003-00","text":"기본 값"}}
 {"id":"la-cos-00015-uniq-0003-00","data":{"id":"la-cos-00015-uniq-0003-00","text":"벚꽃 만발"}}
 {"id":"la-cos-00015-uniq-0067-00","data":{"id":"la-cos-00015-uniq-0067-00","text":"트로피컬 스마일"}}
+{"id":"la-cos-00015-uniq-0120-00","data":{"id":"la-cos-00015-uniq-0120-00","text":"스타릿 체크"}}
 {"id":"la-cos-00016-cmmn-0000-00","data":{"id":"la-cos-00016-cmmn-0000-00","text":"드리미 드롭"}}
 {"id":"la-cos-00016-nrml-0014-00","data":{"id":"la-cos-00016-nrml-0014-00","text":"기본 값"}}
 {"id":"la-cos-00016-uniq-0014-00","data":{"id":"la-cos-00016-uniq-0014-00","text":"프리덤 메이드 캣"}}
@@ -84,10 +85,12 @@
 {"id":"la-cos-00028-nrml-0023-00","data":{"id":"la-cos-00028-nrml-0023-00","text":"기본 값"}}
 {"id":"la-cos-00028-uniq-0023-00","data":{"id":"la-cos-00028-uniq-0023-00","text":"크라운드 루나"}}
 {"id":"la-cos-00028-uniq-0070-00","data":{"id":"la-cos-00028-uniq-0070-00","text":"프린세스 써니 도트"}}
+{"id":"la-cos-00028-uniq-0121-00","data":{"id":"la-cos-00028-uniq-0121-00","text":"로열 폼폼 파스텔"}}
 {"id":"la-cos-00030-cmmn-0000-00","data":{"id":"la-cos-00030-cmmn-0000-00","text":"드리미 드롭"}}
 {"id":"la-cos-00030-nrml-0024-00","data":{"id":"la-cos-00030-nrml-0024-00","text":"기본 값"}}
 {"id":"la-cos-00030-uniq-0024-00","data":{"id":"la-cos-00030-uniq-0024-00","text":"프로스트 플라워즈"}}
 {"id":"la-cos-00030-uniq-0089-00","data":{"id":"la-cos-00030-uniq-0089-00","text":"큐티 블루 하와이"}}
+{"id":"la-cos-00030-uniq-0125-00","data":{"id":"la-cos-00030-uniq-0125-00","text":"스노 멜팅"}}
 {"id":"la-cos-00031-cmmn-0000-00","data":{"id":"la-cos-00031-cmmn-0000-00","text":"드리미 드롭"}}
 {"id":"la-cos-00031-nrml-0025-00","data":{"id":"la-cos-00031-nrml-0025-00","text":"기본 값"}}
 {"id":"la-cos-00031-uniq-0025-00","data":{"id":"la-cos-00031-uniq-0025-00","text":"업비트 가든"}}
@@ -112,6 +115,7 @@
 {"id":"la-cos-00037-nrml-0030-00","data":{"id":"la-cos-00037-nrml-0030-00","text":"기본 값"}}
 {"id":"la-cos-00037-uniq-0030-00","data":{"id":"la-cos-00037-uniq-0030-00","text":"패시네이트 랩"}}
 {"id":"la-cos-00037-uniq-0086-00","data":{"id":"la-cos-00037-uniq-0086-00","text":"비치사이드 지오메트리"}}
+{"id":"la-cos-00037-uniq-0124-00","data":{"id":"la-cos-00037-uniq-0124-00","text":"스위트 홀리데이"}}
 {"id":"la-cos-00038-nrml-0031-00","data":{"id":"la-cos-00038-nrml-0031-00","text":"기본 값"}}
 {"id":"la-cos-00039-cmmn-0000-00","data":{"id":"la-cos-00039-cmmn-0000-00","text":"드리미 드롭"}}
 {"id":"la-cos-00039-nrml-0032-00","data":{"id":"la-cos-00039-nrml-0032-00","text":"기본 값"}}
@@ -163,6 +167,7 @@
 {"id":"la-cos-04003-nrml-0044-00","data":{"id":"la-cos-04003-nrml-0044-00","text":"기본 값"}}
 {"id":"la-cos-04003-uniq-0044-00","data":{"id":"la-cos-04003-uniq-0044-00","text":"텐타클 kimono"}}
 {"id":"la-cos-04003-uniq-0072-00","data":{"id":"la-cos-04003-uniq-0072-00","text":"바닷가의 모노크롬"}}
+{"id":"la-cos-04003-uniq-0122-00","data":{"id":"la-cos-04003-uniq-0122-00","text":"Winter White Fairy"}}
 {"id":"la-cos-04004-nrml-0045-00","data":{"id":"la-cos-04004-nrml-0045-00","text":"기본 값"}}
 {"id":"la-cos-04005-nrml-0046-00","data":{"id":"la-cos-04005-nrml-0046-00","text":"기본 값"}}
 {"id":"la-cos-04007-cmmn-0000-00","data":{"id":"la-cos-04007-cmmn-0000-00","text":"드리미 드롭"}}
@@ -182,6 +187,7 @@
 {"id":"la-cos-04013-nrml-0052-00","data":{"id":"la-cos-04013-nrml-0052-00","text":"기본 값"}}
 {"id":"la-cos-04013-uniq-0052-00","data":{"id":"la-cos-04013-uniq-0052-00","text":"인텔렉트 아카이브"}}
 {"id":"la-cos-04013-uniq-0083-00","data":{"id":"la-cos-04013-uniq-0083-00","text":"고딕 로망스"}}
+{"id":"la-cos-04013-uniq-0123-00","data":{"id":"la-cos-04013-uniq-0123-00","text":"Holly Jolly Gothmas"}}
 {"id":"la-cos-04014-cmmn-0000-00","data":{"id":"la-cos-04014-cmmn-0000-00","text":"드리미 드롭"}}
 {"id":"la-cos-04014-nrml-0053-00","data":{"id":"la-cos-04014-nrml-0053-00","text":"기본 값"}}
 {"id":"la-cos-04014-uniq-0053-00","data":{"id":"la-cos-04014-uniq-0053-00","text":"반짝반짝 매직 스톤"}}

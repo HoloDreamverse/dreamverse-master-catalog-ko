@@ -1,13 +1,13 @@
 {
-  "appVersion": "1.2.101",
+  "appVersion": "1.3.1",
   "files": {
     "master/data/LangAchievementCategory_Kor.jsonl": {
       "bytes": 641,
       "sha256": "aac9cfc8ceca7eabdc03576d5d4ce019feea3671f694c3f2735352d8dad15ee9"
     },
     "master/data/LangAchievementGroup_Kor.jsonl": {
-      "bytes": 7487,
-      "sha256": "7512445fa7eb2930c3c0a74999d5b848cc93afcddfdf4b226f927f154e31cdd4"
+      "bytes": 7726,
+      "sha256": "1113b64b690464687aed28f6328ab278fac53a1df25ac31f14208692545a05b4"
     },
     "master/data/LangAppealText_Kor.jsonl": {
       "bytes": 6828,
@@ -22,8 +22,8 @@
       "sha256": "0d479f7bac31644be430df0315a12328ffa425ff7e2f04f17d634a0831909992"
     },
     "master/data/LangAreaStory_Kor.jsonl": {
-      "bytes": 2931,
-      "sha256": "2f22b956b6ec565444cb237b0423f0a8e280a0651c9a1354d8f040016ddd9865"
+      "bytes": 3216,
+      "sha256": "de13c373a57f383abc1363d803e94788055defada7f4f3bc35429663ec1d8b1e"
     },
     "master/data/LangArea_Kor.jsonl": {
       "bytes": 1739,
@@ -34,8 +34,8 @@
       "sha256": "d712b35243efdeb94a0032bb17dde0053e39f5ad1a86a332c422b848fc277073"
     },
     "master/data/LangCard_Kor.jsonl": {
-      "bytes": 27735,
-      "sha256": "3cbcfa71613e9d5d8758038a7aa234b1abf05b69c73793002214ae25f65f379c"
+      "bytes": 28578,
+      "sha256": "9a14a787ac653108ae522edd1c30f28cd10bf9fb71dd67131a1e549532c7c20a"
     },
     "master/data/LangCharacterGrouping_Kor.jsonl": {
       "bytes": 2626,
@@ -58,8 +58,8 @@
       "sha256": "b0110790db8c6533824291f8509d0a9f270425e65c24204804d43ec161d37035"
     },
     "master/data/LangCharacterVoice_Kor.jsonl": {
-      "bytes": 4697105,
-      "sha256": "a396de16ba1b8b2f94db38b12ce913afee09dcffea1fe72e9fdcce66ac69b671"
+      "bytes": 4898163,
+      "sha256": "c34334108059be52a5f25281dd078c64e7078ca1e1177766d01f50fe7959a287"
     },
     "master/data/LangCharacter_Kor.jsonl": {
       "bytes": 57451,
@@ -74,8 +74,8 @@
       "sha256": "ba343fde73f890524dc7b8054e4ac044ba85373fc3ad188bc2990e963f94e6df"
     },
     "master/data/LangClientCommon_Kor.jsonl": {
-      "bytes": 330795,
-      "sha256": "3ac526dc6de3e54184a7ae88876dabcd8b1b6cdc864c7d819494d7b0b2d0b7d1"
+      "bytes": 349205,
+      "sha256": "25872c4e208dd36d2a9f4acba8e296bf90b3a07056ca762fe8b71cab931215c9"
     },
     "master/data/LangComboCardGameRoleScore_Kor.jsonl": {
       "bytes": 1206,
@@ -86,8 +86,8 @@
       "sha256": "f4b3e554ee11698c4b58c1d286987485c22628a5f1708cf74fac926576043ef6"
     },
     "master/data/LangCondition_Kor.jsonl": {
-      "bytes": 15545,
-      "sha256": "8ee96d8fff6b345963478451ae2a3e00d01364e616c3a1e76a88868f90232ac3"
+      "bytes": 16736,
+      "sha256": "c6c83f1b28aea41cf4b1cd81289bb3fd954a24307af1a723a93f263f9fecf7d6"
     },
     "master/data/LangCookingPuzzleFoodstuff_Kor.jsonl": {
       "bytes": 2930,
@@ -102,8 +102,8 @@
       "sha256": "bd0c3429112b975811b8cbf01f0a56c59c7dd28d6756d206780aeea27f07e701"
     },
     "master/data/LangCostume_Kor.jsonl": {
-      "bytes": 22347,
-      "sha256": "85a20d766c91c5f58cd1c03a03c1cb74b42ed5ae9d4a76615e84bcee4a437c41"
+      "bytes": 22980,
+      "sha256": "72b28d83c2dabc7f48009fafd5a62e7f2472ad0ebae16a4badfcdd667552a7c2"
     },
     "master/data/LangCountry_Kor.jsonl": {
       "bytes": 6226,
@@ -118,20 +118,20 @@
       "sha256": "cecf09d6af345beac8a5c626192cb64dc505778f28e0f66b2d7c3d8786ba4271"
     },
     "master/data/LangEmblem_Kor.jsonl": {
-      "bytes": 234555,
-      "sha256": "5b3fda7ff3a4bf8f57ef56d7390a58c63c0acbcb13ce2f0e26d09ad07c538622"
+      "bytes": 249734,
+      "sha256": "eae4660ac5833ad8878347ae85072cd9d500fc75fd9c553e691fbd3059cc4683"
     },
     "master/data/LangEventStoryChapter_Kor.jsonl": {
-      "bytes": 3960,
-      "sha256": "9e5b25cd5690cf3348411c26aaffddee9ff21eff4a3f1fb78c470d5adbbb02e7"
+      "bytes": 4155,
+      "sha256": "2ade04a6559d2a22ce365b2c8a3a93c4553b2d2aff6c467f8f2019b64df72946"
     },
     "master/data/LangEventStory_Kor.jsonl": {
-      "bytes": 9980,
-      "sha256": "179c7362d59880c762e9d2e3ea68925efd8119391ea5d32cd26ac99f803b45fd"
+      "bytes": 11103,
+      "sha256": "0ea69a5ff79055c9aec557f4db514e1dac894c6b3ad576c568f09a991e6e837b"
     },
     "master/data/LangFacilityAppearance_Kor.jsonl": {
-      "bytes": 4614,
-      "sha256": "591074224a6932653975b569741d4dd8b9c808527eaab72e80a7ad0a7018e498"
+      "bytes": 4630,
+      "sha256": "04d78e8c7c8503cb8f8d851ab4e57cb9a6721272a27b673b087c2a76d0fc7537"
     },
     "master/data/LangFacilityLevel_Kor.jsonl": {
       "bytes": 6556,
@@ -146,32 +146,32 @@
       "sha256": "9d43c1fe8e7502af7c422aa5c6c28ddf1a560786fea5a77e5b1aac33564b08f0"
     },
     "master/data/LangFeatureLock_Kor.jsonl": {
-      "bytes": 8005,
-      "sha256": "4536309d9a55fcd68b536d2b06dfbc0bd93af30452fc90a025905b8410d8c548"
+      "bytes": 8423,
+      "sha256": "679247b9da2c75330ade45ac6c5922e3a0ba91c46fd6257f2cd3dd8a97862a2e"
     },
     "master/data/LangGachaPoint_Kor.jsonl": {
-      "bytes": 2003,
-      "sha256": "58e5675eb74dc24209c966efb9526ebecf762fc746cc32858b8c548650912dee"
+      "bytes": 2263,
+      "sha256": "97011fadac9f61c782188ec0d0759e333c8800ecfc7f2a591994ffa02d1e2d40"
     },
     "master/data/LangGeneratedLiveActiveSkillEffect_Kor.jsonl": {
-      "bytes": 12468,
-      "sha256": "e856f37d46d4bfaffdb1dd5052d194ce4ad429eb9a5a6a2cb5cc1ff797c84e03"
+      "bytes": 13622,
+      "sha256": "7d649b8ef8f45167c900d8f3f266ea799fd909f1458ea5c1d4d54738f0232f9e"
     },
     "master/data/LangGeneratedLiveActiveSkillLevel_Kor.jsonl": {
-      "bytes": 117997,
-      "sha256": "e79fefe20c506ed85a7aea5b2a272dc3dc046425417db34a1dc554d47693312b"
+      "bytes": 121332,
+      "sha256": "b83ba1ed698641eaaf0d1176ccc6f81dc78c66dce86a990a83cb6bd2183c60ec"
     },
     "master/data/LangGeneratedLiveLeaderSkill_Kor.jsonl": {
-      "bytes": 50107,
-      "sha256": "dd48084905bab49ef7601e365c129a34754c13a8eb72ca21e83f1b7a1b888b74"
+      "bytes": 52076,
+      "sha256": "1e43bf7734d41ae6fee38441217cecb885bbe1c554711072d6dc1e1c71ad35c6"
     },
     "master/data/LangGeneratedLivePassiveSkillEffect_Kor.jsonl": {
-      "bytes": 70651,
-      "sha256": "7209d3d3f0f3861c77cc2ffa3792ef1235dfc9431d6e9cf1c0a44fca21f98a76"
+      "bytes": 77169,
+      "sha256": "5485c8037d73e8530e49c24f0d92edf10a3edd0b822bc16607a6b1afe6258d4e"
     },
     "master/data/LangGeneratedLivePassiveSkillLevel_Kor.jsonl": {
-      "bytes": 117010,
-      "sha256": "0c7830688803c557ab3df413ff13c5ae1844814457a7942bf0df54d0b4996406"
+      "bytes": 120893,
+      "sha256": "96879e53fe16ccd13b7441320714795e2c63528eefa1323257f864e64385aa80"
     },
     "master/data/LangGeneratedLiveSkillEffectTarget_Kor.jsonl": {
       "bytes": 18009,
@@ -182,12 +182,12 @@
       "sha256": "673c12eae24ac8a6069287186658b05d93f102aacb62e41bafd18f375761627b"
     },
     "master/data/LangGeneratedLiveSpecialSkillLevel_Kor.jsonl": {
-      "bytes": 108796,
-      "sha256": "3fab6a5f1bd25031231f2b0d79386553ece9e46e2678abe1e416701e4f5036e6"
+      "bytes": 112316,
+      "sha256": "3bffa59c6672ed5b489cf5bfc93fa1f97e94d6c80f405db03d18c244524accdb"
     },
     "master/data/LangGeneratedSkillTreeConnectEffect_Kor.jsonl": {
-      "bytes": 14233,
-      "sha256": "4b40111ebff13268e4d9b675721c61633f4a804f6db6ef1e7ef263b687601836"
+      "bytes": 16397,
+      "sha256": "477c323cb5c03e7a2ba3c87db3b6d81baf1ffc8af91f32ab2e4860f811295caa"
     },
     "master/data/LangGeneratedSkillTreeEffectPassiveTrigger_Kor.jsonl": {
       "bytes": 22686,
@@ -198,32 +198,32 @@
       "sha256": "7dfac1d7e8902ca3b2004e82d852b94d77f98228ba2fce60fca81f0108ef044b"
     },
     "master/data/LangGeneratedSkillTreeEffect_Kor.jsonl": {
-      "bytes": 45927,
-      "sha256": "8b07e210bbe8ef6daa7bd0a450199fd8ea5ab0ea9c453bfc86faa48804bdd850"
+      "bytes": 46673,
+      "sha256": "e2b0b730a775b28bf31127c8e770a786be777f0318315e7f171ae396aaa86479"
     },
     "master/data/LangHelpCategory_Kor.jsonl": {
       "bytes": 2530,
       "sha256": "de5d74c4896ef8d530476a94edc0bfdb56d6e9278097eb5c55e1c3020cfaaa3b"
     },
     "master/data/LangHelpContent_Kor.jsonl": {
-      "bytes": 104930,
-      "sha256": "a21fb7df634892115c8015f89d2dab1a88bcabea1aa6479b656163f28a4c499f"
+      "bytes": 107544,
+      "sha256": "80ab7854e4e7934f203a89d5e3e2fdda530c410fbc177d9603b199c037cc902b"
     },
     "master/data/LangHolograStory_Kor.jsonl": {
       "bytes": 451,
       "sha256": "9561cb8617f6853579bafd18e48154caea8ed0e99aea9617851daee7abe12644"
     },
     "master/data/LangInstantTips_Kor.jsonl": {
-      "bytes": 2737,
-      "sha256": "e755f200be50df11b25937aa9fe405c7d2a8c539a88b7a38c51df2a6f65d15a3"
+      "bytes": 3040,
+      "sha256": "1a0d46757a7f8adcf5f02525b609475edfa3019b78254a20934c8507a3a7682e"
     },
     "master/data/LangItemTypeDetail_Kor.jsonl": {
       "bytes": 2261,
       "sha256": "355fb11a36582badaabfb3be42508e575e9253ca856babf6be94819816c98b93"
     },
     "master/data/LangItem_Kor.jsonl": {
-      "bytes": 52452,
-      "sha256": "97aa0f9996419232ed745cfb96f9ed5f0989d70f5a7f2df5147554da59691009"
+      "bytes": 53667,
+      "sha256": "eac42ab3e9db2868b530026c5434b6ec7afb1feca7a2b8ec13e3e4f7d464df96"
     },
     "master/data/LangJumpRopePhase_Kor.jsonl": {
       "bytes": 570,
@@ -242,8 +242,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "master/data/LangLiveDialogueVoice_Kor.jsonl": {
-      "bytes": 625995,
-      "sha256": "a80f93863674d43b623581ab300947705da0824b0221e72e47d02e72061ad958"
+      "bytes": 633648,
+      "sha256": "af70d276ea24fa5cbe991e1daff21bd38254f3c6a1511060d87e6041668e18b2"
     },
     "master/data/LangLiveLeaderSkill_Kor.jsonl": {
       "bytes": 0,
@@ -289,9 +289,13 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
+    "master/data/LangLiveTower_Kor.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
     "master/data/LangLoadingDisplay_Kor.jsonl": {
-      "bytes": 16740,
-      "sha256": "7a02cd9fa598b04283a7f33a5f6fc37915ce2b4d4e9e20ef3d3df75497efdde7"
+      "bytes": 17087,
+      "sha256": "2edcda0575bd156e3e1caea049386c9b21123d17cbbbcee2ce14b254d71da921"
     },
     "master/data/LangMainStoryChapter_Kor.jsonl": {
       "bytes": 740,
@@ -310,16 +314,16 @@
       "sha256": "67b6df64d1264274b253b0684fa92fbfa9c5b3955d25a0eab32d5f27281813c4"
     },
     "master/data/LangMiniGame_Kor.jsonl": {
-      "bytes": 3554,
-      "sha256": "7a1ed795bb5d5ec4a3673f71abe2dbc820b75e52a2c855507a7c88dde9bd60dd"
+      "bytes": 3823,
+      "sha256": "d7375eb07361e8b42b66c55c8c779e2664faddee7c6af768880da3b55ff1fc24"
     },
     "master/data/LangMissionGroup_Kor.jsonl": {
-      "bytes": 5928,
-      "sha256": "be7679031b62b1769e75df74ebd1d11c6cb6c2dac72c5ebc73b86686a4eb31e9"
+      "bytes": 6613,
+      "sha256": "b092cd9110bdbcf6155487585d091d019d742fae6acd43bc9bd013ea94827c9c"
     },
     "master/data/LangMission_Kor.jsonl": {
-      "bytes": 422113,
-      "sha256": "77919b33eba492d3aa86dfd15a7e4863b9cce91acce69ae82d58d71b0fee942e"
+      "bytes": 436537,
+      "sha256": "60a9955df1d3945d66047eec7079187b30f47852e8ca4a7314754ed3692082f2"
     },
     "master/data/LangMusicCreativeChartTag_Kor.jsonl": {
       "bytes": 826,
@@ -330,12 +334,12 @@
       "sha256": "8e9c78a17436e25b2133366331eb70b856a366b46fdbc2ad1e0a8e19f87eda17"
     },
     "master/data/LangMusicMv_Kor.jsonl": {
-      "bytes": 18106,
-      "sha256": "e39e1c4b1869d85920175a85bb723f60675615399ca46d94441b9fcff1ee524b"
+      "bytes": 19076,
+      "sha256": "e8c1657ba5cecc7936488ba4315b50143f261960a5609a61f030665a16678dbb"
     },
     "master/data/LangMusic_Kor.jsonl": {
-      "bytes": 244459,
-      "sha256": "8d9b68a240dcfb4eb2c233a70ab8f55c71a3c83e61439cbb250e4c2474e64c76"
+      "bytes": 255489,
+      "sha256": "de9dff67114957273ef90d34b8f5e8b0e4b3eb2dfd86d9cbb52f928b59541ca4"
     },
     "master/data/LangParkAccessory_Kor.jsonl": {
       "bytes": 22498,
@@ -346,16 +350,16 @@
       "sha256": "324a5b5ca4e93fb25cb8f575f366b0d8f09776696e1df3bfb2be61c6ea0f7e12"
     },
     "master/data/LangParkFishingBait_Kor.jsonl": {
-      "bytes": 2112,
-      "sha256": "368afebd82f2838ebb13dbe4b5b0442c8afcda874466841196abee992e38c5f7"
+      "bytes": 2882,
+      "sha256": "20e56570c10551240f4cd8d7af74fa2a674f38b200b22280a82d00e352b5e6d3"
     },
     "master/data/LangParkFishingFishSpecies_Kor.jsonl": {
       "bytes": 485,
       "sha256": "16daffc70d8aafb5fe0634daa54c1e84327505c8f497781a04caa7d940b36587"
     },
     "master/data/LangParkFishingFish_Kor.jsonl": {
-      "bytes": 36816,
-      "sha256": "42a2ba8a0516661c6753912a49e20cc12f6d82481066ab4089cb7cb7fb0365a8"
+      "bytes": 45916,
+      "sha256": "b864a36dda82c6906314e0edc03b45b52e7814c66f88732bd726fbcd42b6dd94"
     },
     "master/data/LangParkFishingRod_Kor.jsonl": {
       "bytes": 984,
@@ -366,8 +370,8 @@
       "sha256": "7875b0e9078ab33e2a9c17b5844cafe1fd56b1b464fc40958d8eeddb8be52fe9"
     },
     "master/data/LangParkPermanenceAction_Kor.jsonl": {
-      "bytes": 1073,
-      "sha256": "fd0ef10852e9d8994fdd48f299cb9324eaa56bf4e267d6e92a35b48808059280"
+      "bytes": 1854,
+      "sha256": "f0874faf08d1d2a0b2c3d8bb4e21036c3c1a0426213a3b921ad48e7ed100ed0f"
     },
     "master/data/LangParkPermanence_Kor.jsonl": {
       "bytes": 0,
@@ -386,36 +390,36 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "master/data/LangParkQuestStep_Kor.jsonl": {
-      "bytes": 154887,
-      "sha256": "c13766b33edaa901fe1db0fe5297e512593a085261f37ed5bf92cc289553ad9a"
+      "bytes": 155553,
+      "sha256": "47a68e6d53db18d412d3600c2ddc1a6e4278f024f6d560c296b0232470222500"
     },
     "master/data/LangParkQuest_Kor.jsonl": {
-      "bytes": 37110,
-      "sha256": "9cf47b173339469e5604b41840ea0976eab4d5327cf03b6cf94b1b779f490a5c"
+      "bytes": 37567,
+      "sha256": "c287213b1f577c9b34ab56e1d91cd2e3ad71d6320e7b84646945a7e5f4b4489f"
     },
     "master/data/LangParkTalk_Kor.jsonl": {
-      "bytes": 940201,
-      "sha256": "4c6222efdc338a421d41af9ca6d4b2b8a548f9e42da93ecf7deb218fbec93349"
+      "bytes": 941426,
+      "sha256": "607e11241317821db8ed0ab3751e8ed29b81ffe4ab614fdd051fa2d3d9ac279e"
     },
     "master/data/LangParkTargetMapping_Kor.jsonl": {
-      "bytes": 5084,
-      "sha256": "7968b98e74e5ad5f3c7b0a5b96d053f94743f36c8eeda492475cc5692348d71c"
+      "bytes": 5429,
+      "sha256": "e2bba743cd34c9049dd79aa6c9bfd89a8be858a37e56e54194c0decdc8da45a0"
     },
     "master/data/LangParkTimeTransition_Kor.jsonl": {
       "bytes": 1868,
       "sha256": "d1fcd1d3aa47ff71c88b0197e37ceb387475f60b3266ca474dc603ef4e757d72"
     },
     "master/data/LangPoster_Kor.jsonl": {
-      "bytes": 7191,
-      "sha256": "a3318f1f650eaf48c15c23a80b23c95123a625b9f51f8f6fe15990ccb66f77fa"
+      "bytes": 7536,
+      "sha256": "83e34690657cc15983277ab5b249f9da903667b58b2c490504568920298791e9"
     },
     "master/data/LangPreferenceCapacityLimit_Kor.jsonl": {
       "bytes": 495,
       "sha256": "7e8f50f30a671fe0b0fe61bdb405c4591c88bc2b14ebd069624b99c5305bb1ed"
     },
     "master/data/LangResourceObtainmentRoute_Kor.jsonl": {
-      "bytes": 10745,
-      "sha256": "087dff06730bfb72e4c2b4345e3c09d5d0f4bf7bea3a5a178ba9ccdf66d6b243"
+      "bytes": 11455,
+      "sha256": "b1fa3b3b3a835dacee3cb73886ccf6f42a2791df6078d971bcbfc81a8eb66d07"
     },
     "master/data/LangResourceTypeDetail_Kor.jsonl": {
       "bytes": 7858,
@@ -426,16 +430,24 @@
       "sha256": "839f8293562d435525ad201b8250bbcebea20628e17b845e37ea9043b77e1352"
     },
     "master/data/LangSdCostumeHairAccessory_Kor.jsonl": {
-      "bytes": 67500,
-      "sha256": "7344ea0c654bbc9c825e88babc50ae72595886043294869173261270c0756754"
+      "bytes": 77274,
+      "sha256": "81c4e0a85099c99cbada832261398a4d49150e3136724a2cf0bab74ed9510e56"
     },
     "master/data/LangSdCostume_Kor.jsonl": {
-      "bytes": 35095,
-      "sha256": "dab5db9efc890c6e42e95d7788f98082ff589341d9d0a67e587f0869af45c625"
+      "bytes": 35752,
+      "sha256": "c7148053b14e3ea2c3f04e32b205f2ffbe362a292c751ea4b91d8359fef1ebc6"
     },
     "master/data/LangSemiResourceTypeDetail_Kor.jsonl": {
       "bytes": 1201,
       "sha256": "0d21ab48a262758357bcef3d18829a6d467cf5450e8b21aec8c9f47b37bd865f"
+    },
+    "master/data/LangShogiCharacterVoice_Kor.jsonl": {
+      "bytes": 41794,
+      "sha256": "56a5ab5a72b9f83fd541f7bc99a1732ebf30d58a3d3b1fef041a1f0a34fa6742"
+    },
+    "master/data/LangShogi_Kor.jsonl": {
+      "bytes": 1094,
+      "sha256": "2b3f0455700aaea0b0915069fa430515f02f3c2e6afaa0a0339a7ee2cae81b2c"
     },
     "master/data/LangSkillTreeConnectEffect_Kor.jsonl": {
       "bytes": 0,
@@ -466,20 +478,20 @@
       "sha256": "0ed5a07c18907a8270554ed25d1221095aabd88694d4161f09b9751002e4bca3"
     },
     "master/data/LangStamp_Kor.jsonl": {
-      "bytes": 48713,
-      "sha256": "a59353e6cf92a61ca034d81f71fa0ca565a0003a6a1901b4a79aa41cc92f8582"
+      "bytes": 56394,
+      "sha256": "7561711f8b0731e8167797c9afed949297eeba55d7d46ae359a17b25c237b1c2"
     },
     "master/data/LangTipsDetail_Kor.jsonl": {
-      "bytes": 115126,
-      "sha256": "46037c0638a3ec830e0e23e878b46fbd0bd79c2fe77fb6bff8fa88f59e14a662"
+      "bytes": 125852,
+      "sha256": "3e8d397ad2d91b6c6bca3813ef0f07ad11ddf8f260bc72529c581cef38db13b3"
     },
     "master/data/LangTips_Kor.jsonl": {
-      "bytes": 22234,
-      "sha256": "5e01a547457153294b01ea8edb9e16405245b8a2b7a065d39ca1e70d859c5689"
+      "bytes": 24462,
+      "sha256": "d94bc722efa5e10362d145aab9a307253d08ad4efdc062b0e1074a7ab417bfd0"
     },
     "master/data/LangTutorial_Kor.jsonl": {
-      "bytes": 1535,
-      "sha256": "41adab79a0059d91de03548cb3e0f7dccfaabd2372e6c364b07016806ae0fc89"
+      "bytes": 2009,
+      "sha256": "b45db3451d8488363ea7bd7b9fb6d89c1a6671418999c27ba5934f7079f8d5b0"
     },
     "master/data/LangWallpaper_Kor.jsonl": {
       "bytes": 1332,
@@ -496,11 +508,11 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "kor",
-  "masterVersion": "1e7e0e9790e0d2e27712c5eb3f71470230fa977f9b75d7c8fa7b2a7dad3c292d",
+  "masterVersion": "92db6503322b911e6941052ec66d4a10bcc753f3cdb11889c7c7efc90989c78c",
   "notices": {
     "notices/notices_kor.json": {
-      "bytes": 18938,
-      "sha256": "81cba8fa9081591297847e0597bc976016a3d31a7c9950c8d95c2beb78adabf8"
+      "bytes": 19320,
+      "sha256": "d3230dd2e604487c79b12c72adc0c17ccf0fa91835a67d8e9de2808c02657ec3"
     }
   },
   "region": "jp",

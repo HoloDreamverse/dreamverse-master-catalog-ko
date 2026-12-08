@@ -6,6 +6,7 @@
 {"id":"la-card_flavor-00012-5-uniq-0062-00","data":{"id":"la-card_flavor-00012-5-uniq-0062-00","text":"Energetic 스플래시!"}}
 {"id":"la-card_flavor-00014-5-uniq-0075-00","data":{"id":"la-card_flavor-00014-5-uniq-0075-00","text":"나른한 여름날의 Wolf Heart"}}
 {"id":"la-card_flavor-00015-5-uniq-0067-00","data":{"id":"la-card_flavor-00015-5-uniq-0067-00","text":"해변에서 폭발하는 광채 샷!"}}
+{"id":"la-card_flavor-00015-5-uniq-0120-00","data":{"id":"la-card_flavor-00015-5-uniq-0120-00","text":"엘리트 산타가 찾아왔다!"}}
 {"id":"la-card_flavor-00016-5-uniq-0076-00","data":{"id":"la-card_flavor-00016-5-uniq-0076-00","text":"파라솔 아래 리버티 캣"}}
 {"id":"la-card_flavor-00017-5-uniq-0077-00","data":{"id":"la-card_flavor-00017-5-uniq-0077-00","text":"밀림을 누비는 와일드 서머!"}}
 {"id":"la-card_flavor-00018-5-uniq-0068-00","data":{"id":"la-card_flavor-00018-5-uniq-0068-00","text":"여름의 일격! 물총 아르페지오"}}
@@ -16,13 +17,16 @@
 {"id":"la-card_flavor-00026-5-uniq-0065-00","data":{"id":"la-card_flavor-00026-5-uniq-0065-00","text":"한여름의 복슬복슬 플로트 타임"}}
 {"id":"la-card_flavor-00027-5-uniq-0092-00","data":{"id":"la-card_flavor-00027-5-uniq-0092-00","text":"한가로이 보내는 나무 그늘 바캉스"}}
 {"id":"la-card_flavor-00028-5-uniq-0070-00","data":{"id":"la-card_flavor-00028-5-uniq-0070-00","text":"느긋한 공주의 응석 해변"}}
+{"id":"la-card_flavor-00028-5-uniq-0121-00","data":{"id":"la-card_flavor-00028-5-uniq-0121-00","text":"빛나는 프린세스 심포니"}}
 {"id":"la-card_flavor-00030-5-uniq-0089-00","data":{"id":"la-card_flavor-00030-5-uniq-0089-00","text":"열기를 진정시키는 힐링 한 입"}}
+{"id":"la-card_flavor-00030-5-uniq-0125-00","data":{"id":"la-card_flavor-00030-5-uniq-0125-00","text":"살짝 취한 아가씨와 두근두근 파티"}}
 {"id":"la-card_flavor-00031-5-uniq-0105-00","data":{"id":"la-card_flavor-00031-5-uniq-0105-00","text":"비타민 컬러 낙엽 샤워"}}
 {"id":"la-card_flavor-00032-5-uniq-0093-00","data":{"id":"la-card_flavor-00032-5-uniq-0093-00","text":"일사불란 후루룩 타임"}}
 {"id":"la-card_flavor-00034-5-uniq-0090-00","data":{"id":"la-card_flavor-00034-5-uniq-0090-00","text":"행복을 나누는 Meat For You"}}
 {"id":"la-card_flavor-00035-5-uniq-0082-00","data":{"id":"la-card_flavor-00035-5-uniq-0082-00","text":"총수 전용! 시크릿 풀"}}
 {"id":"la-card_flavor-00036-5-uniq-0078-00","data":{"id":"la-card_flavor-00036-5-uniq-0078-00","text":"파도 소리에 편안해지는 유능한 간부"}}
 {"id":"la-card_flavor-00037-5-uniq-0086-00","data":{"id":"la-card_flavor-00037-5-uniq-0086-00","text":"뒤돌아본 순간의 aventure"}}
+{"id":"la-card_flavor-00037-5-uniq-0124-00","data":{"id":"la-card_flavor-00037-5-uniq-0124-00","text":"책략가 박사와 홀딱 반한 파티"}}
 {"id":"la-card_flavor-03001-5-uniq-0114-00","data":{"id":"la-card_flavor-03001-5-uniq-0114-00","text":"비몽사몽 몸단장을"}}
 {"id":"la-card_flavor-03002-5-uniq-0113-00","data":{"id":"la-card_flavor-03002-5-uniq-0113-00","text":"별이 빛나는 밤, 느긋한 목욕 타임"}}
 {"id":"la-card_flavor-03003-5-uniq-0115-00","data":{"id":"la-card_flavor-03003-5-uniq-0115-00","text":"따끈따끈 양지 스마일"}}
@@ -34,9 +38,11 @@
 {"id":"la-card_flavor-03009-5-uniq-0088-00","data":{"id":"la-card_flavor-03009-5-uniq-0088-00","text":"파도 사이에 흔들리는 Body ＆ Soul"}}
 {"id":"la-card_flavor-04001-5-uniq-0071-00","data":{"id":"la-card_flavor-04001-5-uniq-0071-00","text":"해변에 꽂히는 Reaper's Spike"}}
 {"id":"la-card_flavor-04003-5-uniq-0072-00","data":{"id":"la-card_flavor-04003-5-uniq-0072-00","text":"파도 소리의 기억을 더듬으며"}}
+{"id":"la-card_flavor-04003-5-uniq-0122-00","data":{"id":"la-card_flavor-04003-5-uniq-0122-00","text":"Sweet Snow INAvitation"}}
 {"id":"la-card_flavor-04007-5-uniq-0106-00","data":{"id":"la-card_flavor-04007-5-uniq-0106-00","text":"이 손에 희망의 결실을♪"}}
 {"id":"la-card_flavor-04012-5-uniq-0087-00","data":{"id":"la-card_flavor-04012-5-uniq-0087-00","text":"이게 나의 강추!"}}
 {"id":"la-card_flavor-04013-5-uniq-0083-00","data":{"id":"la-card_flavor-04013-5-uniq-0083-00","text":"지성을 풍요롭게 하는 나이트 풀"}}
+{"id":"la-card_flavor-04013-5-uniq-0123-00","data":{"id":"la-card_flavor-04013-5-uniq-0123-00","text":"캔들라이트에 이끌려"}}
 {"id":"la-card_flavor-04014-5-uniq-0094-00","data":{"id":"la-card_flavor-04014-5-uniq-0094-00","text":"미소가 눈부신 Sand castle"}}
 {"id":"la-card_flavor-04015-5-uniq-0099-00","data":{"id":"la-card_flavor-04015-5-uniq-0099-00","text":"매혹의 Magic Potion"}}
 {"id":"la-card_flavor-04016-5-uniq-0079-00","data":{"id":"la-card_flavor-04016-5-uniq-0079-00","text":"후와와의 Flowing Summer"}}

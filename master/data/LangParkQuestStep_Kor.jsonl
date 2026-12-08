@@ -83,6 +83,8 @@
 {"id":"la-quest-area-a01-28-1-3","data":{"id":"la-quest-area-a01-28-1-3","text":"신상품 아이디어 구상은 잘됐을까? 네포라보 마트에서 이나니스&키아라에게 물어보자"}}
 {"id":"la-quest-area-a01-29-1-1","data":{"id":"la-quest-area-a01-29-1-1","text":"holoX가 뭔가 수상한 움직임을 보이고 있다. 상황을 보러 가보자!"}}
 {"id":"la-quest-area-a01-29-1-2","data":{"id":"la-quest-area-a01-29-1-2","text":"어둠 속 추격 시작! 한밤의 전투가 시작된다!"}}
+{"id":"la-quest-area-a01-30-1-1","data":{"id":"la-quest-area-a01-30-1-1","text":"하모니 가든 스테이지로 가서 {character}에게 말을 걸자!"}}
+{"id":"la-quest-area-a01-30-1-2","data":{"id":"la-quest-area-a01-30-1-2","text":"그랜드 오픈 라이브를 위해 특훈 시작! 준비가 되면 {character}와 이야기하자!"}}
 {"id":"la-quest-area-a02-01-1-1","data":{"id":"la-quest-area-a02-01-1-1","text":"생각 중?인 {character}의 이야기를 들어보자"}}
 {"id":"la-quest-area-a02-01-1-2","data":{"id":"la-quest-area-a02-01-1-2","text":"한 곡 한 곡 전력을 다해! 라이브에서 25종류의 악곡을 플레이하자"}}
 {"id":"la-quest-area-a02-01-1-3","data":{"id":"la-quest-area-a02-01-1-3","text":"연출 아이디어가 잔뜩 나왔다! 로비에 있는 {character}에게 말을 걸자"}}
@@ -185,6 +187,8 @@
 {"id":"la-quest-area-a03-18-1-2","data":{"id":"la-quest-area-a03-18-1-2","text":"멋진 특등석으로! {character}(와)과 프린세스 마린호를 업그레이드하자"}}
 {"id":"la-quest-area-a03-19-1-1","data":{"id":"la-quest-area-a03-19-1-1","text":"맛있는 음료로 특별하게. 프린세스 마린호의 {character}(와)과 합류하자"}}
 {"id":"la-quest-area-a03-19-1-2","data":{"id":"la-quest-area-a03-19-1-2","text":"특등석을 더욱 호화롭게! {character}(와)과 프린세스 마린호를 강화하자"}}
+{"id":"la-quest-area-a03-20-1-1","data":{"id":"la-quest-area-a03-20-1-1","text":"스플래시 스타디움에 holo멤버가 모여있다. 상황을 보러 가자!"}}
+{"id":"la-quest-area-a03-20-1-2","data":{"id":"la-quest-area-a03-20-1-2","text":"둥실둥실 파이트 시작! 흠뻑 퀸의 자리는 누구의 손에?!"}}
 {"id":"la-quest-chr-00001-1-1","data":{"id":"la-quest-chr-00001-1-1","text":"라이브 스테이지에 가자"}}
 {"id":"la-quest-chr-00001-1-2","data":{"id":"la-quest-chr-00001-1-2","text":"따끈따끈 데이트의 시작. 파크 내에서 기다리는 {character}에게 서둘러 가자"}}
 {"id":"la-quest-chr-00001-1-3","data":{"id":"la-quest-chr-00001-1-3","text":"라이브 스테이지에 있는 {character}(와)과 대화하자"}}

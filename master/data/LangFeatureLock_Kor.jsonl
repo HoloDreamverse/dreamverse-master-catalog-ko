@@ -15,6 +15,8 @@
 {"id":"la-feature_lock-gacha-title","data":{"id":"la-feature_lock-gacha-title","text":"뽑기"}}
 {"id":"la-feature_lock-jump_rope-title","data":{"id":"la-feature_lock-jump_rope-title","text":"줄넘기"}}
 {"id":"la-feature_lock-live-title","data":{"id":"la-feature_lock-live-title","text":"라이브"}}
+{"id":"la-feature_lock-live_tower-description","data":{"id":"la-feature_lock-live_tower-description","text":"개방 조건: 구역 퀘스트 「꿈의 스테이지로! 미션 개시」클리어"}}
+{"id":"la-feature_lock-live_tower-title","data":{"id":"la-feature_lock-live_tower-title","text":"챌린지 라이브"}}
 {"id":"la-feature_lock-menu-title","data":{"id":"la-feature_lock-menu-title","text":"메뉴"}}
 {"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","data":{"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","text":"메가 스피어 코인 교환소"}}
 {"id":"la-feature_lock-mission_pass-description","data":{"id":"la-feature_lock-mission_pass-description","text":"개방 조건: 메인 퀘스트 5화 클리어"}}
@@ -51,6 +53,7 @@
 {"id":"la-feature_lock-park_print_booth-title","data":{"id":"la-feature_lock-park_print_booth-title","text":"메가프리"}}
 {"id":"la-feature_lock-park_time_period-title","data":{"id":"la-feature_lock-park_time_period-title","text":"시간 변경"}}
 {"id":"la-feature_lock-poster-title","data":{"id":"la-feature_lock-poster-title","text":"메모리"}}
+{"id":"la-feature_lock-shogi","data":{"id":"la-feature_lock-shogi","text":"둥실둥실 파이트"}}
 {"id":"la-feature_lock-skill_tree-description","data":{"id":"la-feature_lock-skill_tree-description","text":"개방 조건: 메인 퀘스트 6화 클리어"}}
 {"id":"la-feature_lock-skill_tree-title","data":{"id":"la-feature_lock-skill_tree-title","text":"Holo멤버 보드"}}
 {"id":"la-feature_lock-splash_ball","data":{"id":"la-feature_lock-splash_ball","text":"스플래시 볼"}}

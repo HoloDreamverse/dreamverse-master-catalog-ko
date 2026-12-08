@@ -38,12 +38,18 @@
 {"id":"la-park_fishing_fish-0019-name","data":{"id":"la-park_fishing_fish-0019-name","text":"정원장어"}}
 {"id":"la-park_fishing_fish-0020-description","data":{"id":"la-park_fishing_fish-0020-description","text":"천적을 혼란시키는 소용돌이 모양에서, 성장하면 줄무늬로 옷을 갈아입는 경이로운 패셔니스타. 보는 이의 미적 센스를 충족해주는 최고의 비주얼 담당이다."}}
 {"id":"la-park_fishing_fish-0020-name","data":{"id":"la-park_fishing_fish-0020-name","text":"옹달샘돔"}}
+{"id":"la-park_fishing_fish-0021-description","data":{"id":"la-park_fishing_fish-0021-description","text":"거친 파도에 단련된 칠흑의 줄무늬, 『바다의 제왕』이라 경외받으며 통칭 줄돔이라고도 한다. 조개껍데기도 분쇄하는 강인한 턱과 이빨을, 젓가락으로 맞선다! 회를 뜨면 그 살의 탄력에 경악을 금치 못할 터!"}}
+{"id":"la-park_fishing_fish-0021-name","data":{"id":"la-park_fishing_fish-0021-name","text":"돌돔"}}
 {"id":"la-park_fishing_fish-0022-description","data":{"id":"la-park_fishing_fish-0022-description","text":"선명한 오렌지색과 검은색의 모양은 그야말로 불꽃 같다. 얼굴은 귀엽지만 혈기가 왕성한 성격이라 영역 다툼은 일상다반사. 불타는 듯한 광채에 보기만 해도 가슴이 뜨거워진다!"}}
 {"id":"la-park_fishing_fish-0022-name","data":{"id":"la-park_fishing_fish-0022-name","text":"플레임 엔젤피시"}}
 {"id":"la-park_fishing_fish-0023-description","data":{"id":"la-park_fishing_fish-0023-description","text":"아종이라 불리던 거짓된 나날에 작별을 고하고 2017년에 신종으로 다시 태어났다! 관상용이라 얕보지 말지어다. 지역에 따라서는 튀김, 조림으로 다뤄지는 숨은 복병이다!"}}
 {"id":"la-park_fishing_fish-0023-name","data":{"id":"la-park_fishing_fish-0023-name","text":"비녀자리돔"}}
 {"id":"la-park_fishing_fish-0024-description","data":{"id":"la-park_fishing_fish-0024-description","text":"불로의 전설을 가진 바다의 장수왕. 마늘을 넣고 화끈하게 구우면, 진한 내장과 탱글탱글한 살이 먹는 이의 마음을 사로잡는다! 그 감칠맛은 만국 공통이다."}}
 {"id":"la-park_fishing_fish-0024-name","data":{"id":"la-park_fishing_fish-0024-name","text":"바닷가재"}}
+{"id":"la-park_fishing_fish-0025-description","data":{"id":"la-park_fishing_fish-0025-description","text":"대단히 얌전한 성격의 상어로, 기본적으로는 수족관의 힐링 담당. 고양이 귀를 흔들며 바다 밑을 나아가는 모습은 물론이거니와, 수조 너머로 눈이 마주치면 능청스러운 그 표정에 사로잡힐 것이 분명하다!"}}
+{"id":"la-park_fishing_fish-0025-name","data":{"id":"la-park_fishing_fish-0025-name","text":"괭이상어"}}
+{"id":"la-park_fishing_fish-0026-description","data":{"id":"la-park_fishing_fish-0026-description","text":"색이 선명하고 고상한 군모. 하지만 한번 단단한 유대가 맺어지면 그 인상은 크게 변한다! 빈틈투성이로 다가오는 모습은 바다 제일의 반전 매력이다!"}}
+{"id":"la-park_fishing_fish-0026-name","data":{"id":"la-park_fishing_fish-0026-name","text":"나폴레옹 피시"}}
 {"id":"la-park_fishing_fish-0027-description","data":{"id":"la-park_fishing_fish-0027-description","text":"깜찍한 생김새로 수족관에서 부동의 지위를 차지하는 인기 물고기. 일부 지역에서는 예부터 친숙한 식재료로, 보며 힐링하고 먹으며 놀라는, 두 번 즐기는 심해의 기적."}}
 {"id":"la-park_fishing_fish-0027-name","data":{"id":"la-park_fishing_fish-0027-name","text":"개복치"}}
 {"id":"la-park_fishing_fish-0028-description","data":{"id":"la-park_fishing_fish-0028-description","text":"언젠가는 낚고 싶은 꿈의 물고기. 바다 밑을 걷거나 가슴지느러미를 펼쳐 상대를 놀라게 하는 등, 마치 광대 같지만 커다란 지느러미로 날개 치듯 헤엄치는 모습은 정말 멋지다."}}
@@ -52,6 +58,12 @@
 {"id":"la-park_fishing_fish-0029-name","data":{"id":"la-park_fishing_fish-0029-name","text":"똑똑하쥐가오리"}}
 {"id":"la-park_fishing_fish-0030-description","data":{"id":"la-park_fishing_fish-0030-description","text":"낚시꾼들의 꿈이며, 색이 선명하고 우아한 새우. 셀럽 느낌이 나는 자태이지만, 놀라면 몸을 둥글게 말고 뒤로 튀는 『이상한 동작』은 무심결에 웃음이 나온다."}}
 {"id":"la-park_fishing_fish-0030-name","data":{"id":"la-park_fishing_fish-0030-name","text":"귀엽닭새우"}}
+{"id":"la-park_fishing_fish-0031-description","data":{"id":"la-park_fishing_fish-0031-description","text":"해파리군을 닮은 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 입가에 점이 있다느니 없다느니, 낚시꾼들 사이에서 소문이 자자하다."}}
+{"id":"la-park_fishing_fish-0031-name","data":{"id":"la-park_fishing_fish-0031-name","text":"해파리군과 닮은 인형"}}
+{"id":"la-park_fishing_fish-0032-description","data":{"id":"la-park_fishing_fish-0032-description","text":"조수군을 방불케 하는 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 얼마나 귀여운지, 낚았을 때는 저도 모르게 한숨이 새어 나올 정도. 낚시꾼들 사이에서도 인기 만점이다!"}}
+{"id":"la-park_fishing_fish-0032-name","data":{"id":"la-park_fishing_fish-0032-name","text":"조수군을 방불케 하는 인형"}}
+{"id":"la-park_fishing_fish-0033-description","data":{"id":"la-park_fishing_fish-0033-description","text":"우니와 헷갈리는 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 폭신폭신한 털이 낚시꾼들에게 매우 인기이며, 이것을 노리고 외줄낚시를 하는 사람도 있다."}}
+{"id":"la-park_fishing_fish-0033-name","data":{"id":"la-park_fishing_fish-0033-name","text":"우니와 헷갈리는 인형"}}
 {"id":"la-park_fishing_fish-0034-description","data":{"id":"la-park_fishing_fish-0034-description","text":"과거에 장군 가문에서 인정했다는 고상한 이미지지만, 실은 가혹한 환경에서 목숨을 이어가는 서민적 물고기. 겨울에 황금색으로 바삭하게 튀기면 고급 요리도 부럽지 않은 별미가 된다!"}}
 {"id":"la-park_fishing_fish-0034-name","data":{"id":"la-park_fishing_fish-0034-name","text":"빙어"}}
 {"id":"la-park_fishing_fish-0035-description","data":{"id":"la-park_fishing_fish-0035-description","text":"일본에선 『가을의 칼』이란 이름으로 불리는, 은색으로 빛나는 회유어. 처마 밑 화로 위에서 기름이 팡팡 터지는 소리는 가을의 방문을 알린다. 회는 살살 녹고, 구우면 향긋한 서민의 맛이다!"}}
@@ -90,6 +102,8 @@
 {"id":"la-park_fishing_fish-0051-name","data":{"id":"la-park_fishing_fish-0051-name","text":"참치"}}
 {"id":"la-park_fishing_fish-0052-description","data":{"id":"la-park_fishing_fish-0052-description","text":"깊고 깊은 암흑에 사는 납작한 신비. 심해를 근거지로 삼고 있어 빛에 약하고 몸이 매우 섬세하다. 만약 기적적으로 만날 수 있다면 그 덧없는 아름다움을 눈에 새겨두자!"}}
 {"id":"la-park_fishing_fish-0052-name","data":{"id":"la-park_fishing_fish-0052-name","text":"우무문어"}}
+{"id":"la-park_fishing_fish-0053-description","data":{"id":"la-park_fishing_fish-0053-description","text":"칠흑 같은 심해에 흔들리는 한 줄기 빛 『등불』을 밝히는 바다의 마술사. 수컷이 암컷에게 다가가 이윽고 하나로 녹아드는 신비한 생태는 마치 판타지 스토리 같다."}}
+{"id":"la-park_fishing_fish-0053-name","data":{"id":"la-park_fishing_fish-0053-name","text":"초롱아귀"}}
 {"id":"la-park_fishing_fish-0054-description","data":{"id":"la-park_fishing_fish-0054-description","text":"5억 년의 시간을 넘어 심해에서 떠오른 살아 있는 화석. 유구한 시간을 뛰어넘은 그들에게 인간의 역사는 순식간에 불과하다는 것을 통감하게 된다."}}
 {"id":"la-park_fishing_fish-0054-name","data":{"id":"la-park_fishing_fish-0054-name","text":"앵무조개"}}
 {"id":"la-park_fishing_fish-0055-description","data":{"id":"la-park_fishing_fish-0055-description","text":"영역을 침범한다면 인간에게도 덤벼드는 바다의 갱. 포획도 조리도 까다로운 녀석이지만, 일단 튀겨버리면 미식 체험이 기다리고 있는 고급 생선이다!"}}
@@ -98,6 +112,10 @@
 {"id":"la-park_fishing_fish-0056-name","data":{"id":"la-park_fishing_fish-0056-name","text":"산갈치"}}
 {"id":"la-park_fishing_fish-0057-description","data":{"id":"la-park_fishing_fish-0057-description","text":"칠흑 같은 해역에 떠오르는 18미터의 거대한 몸은 신화 그 자체. 하지만 수명은 겨우 3년으로 놀랄 만큼 허무하다. 운 좋게 발견한다면 「안녕!」 하고 다정하게 말을 걸어보자!"}}
 {"id":"la-park_fishing_fish-0057-name","data":{"id":"la-park_fishing_fish-0057-name","text":"대왕오징어"}}
+{"id":"la-park_fishing_fish-0058-description","data":{"id":"la-park_fishing_fish-0058-description","text":"약 4억 년의 역사를 가진 심해의 대선배. 4억 년이나 디자인 변경조차 하지 않은 선배는 진화의 미싱 링크를 메우는 열쇠. 만약 발견한다면 경의를 담아 인사하자!"}}
+{"id":"la-park_fishing_fish-0058-name","data":{"id":"la-park_fishing_fish-0058-name","text":"실러캔스"}}
+{"id":"la-park_fishing_fish-0059-description","data":{"id":"la-park_fishing_fish-0059-description","text":"늑대 가면을 쓴 고독한 수호자. 사랑에 살고 싸움에 지치면 바위 굴에 틀어박히는 모습에서 깊은 자애가 느껴진다. 지역에 따라서는 뫼니에르나 튀김으로 먹으며 미식가와 어부에게 사랑받고 있다."}}
+{"id":"la-park_fishing_fish-0059-name","data":{"id":"la-park_fishing_fish-0059-name","text":"늑대고기"}}
 {"id":"la-park_fishing_fish-0060-description","data":{"id":"la-park_fishing_fish-0060-description","text":"이름은 물론이거니와 최대 7미터에 달하는 거대한 몸과 큰 입이 공포를 조장한다. 하지만 생태는 여전히 수수께끼의 베일에 싸여 있기에 만약 낚는다면 관계 기관에 연락할 것!"}}
 {"id":"la-park_fishing_fish-0060-name","data":{"id":"la-park_fishing_fish-0060-name","text":"넓은주둥이상어"}}
 {"id":"la-park_fishing_fish-0061-description","data":{"id":"la-park_fishing_fish-0061-description","text":"낚시꾼들에게 동경의 대상이며, 그 아름다운 모습은 그야말로 『얼음 요정』이지만 실은 활발하다. 멍하니 있는 상대에게는 촉수로 가차 없이 돌진하니 주의하자."}}
@@ -106,6 +124,12 @@
 {"id":"la-park_fishing_fish-0062-name","data":{"id":"la-park_fishing_fish-0062-name","text":"섹시청초줄돔"}}
 {"id":"la-park_fishing_fish-0063-description","data":{"id":"la-park_fishing_fish-0063-description","text":"언젠가는 낚아 보고 싶을 만큼 동경하는 물고기. 쥐의 귀까지 달려 있지만 물고기이며 몸은 보리멸 같지만 보리멸의 친척조차도 아닌, 그야말로 『혼돈』을 구현하고 있다."}}
 {"id":"la-park_fishing_fish-0063-name","data":{"id":"la-park_fishing_fish-0063-name","text":"무쥘서어"}}
+{"id":"la-park_fishing_fish-0064-description","data":{"id":"la-park_fishing_fish-0064-description","text":"유키민을 닮은 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 그 사랑스러움에 팬이 계속 늘고 있으며, 특히 구르는 모습은 SNS에서도 화제를 모으고 있다."}}
+{"id":"la-park_fishing_fish-0064-name","data":{"id":"la-park_fishing_fish-0064-name","text":"유키민 모양 인형"}}
+{"id":"la-park_fishing_fish-0065-description","data":{"id":"la-park_fishing_fish-0065-description","text":"이치미쿠마 같은 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 혹시 발견한다면 대해원으로 나갈 그날을 위해 지금부터 한패로 끌어들이자!"}}
+{"id":"la-park_fishing_fish-0065-name","data":{"id":"la-park_fishing_fish-0065-name","text":"이치미쿠마 같은 인형"}}
+{"id":"la-park_fishing_fish-0066-description","data":{"id":"la-park_fishing_fish-0066-description","text":"Mr. Squeaks를 닮은 듯한 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 작은 리본이 사랑스러우니 발견한다면 낚시꾼들에게 자랑하자!"}}
+{"id":"la-park_fishing_fish-0066-name","data":{"id":"la-park_fishing_fish-0066-name","text":"Mr. Squeaks를 닮은 듯한 인형"}}
 {"id":"la-park_fishing_fish-0067-description","data":{"id":"la-park_fishing_fish-0067-description","text":"『늑대』라는 별명이 있다. 전갱이라고 얕보고 덤볐다가는 거세게 당기는 힘에 경악한다. 그런 명승부 끝에 획득한 승리의 맛은 참치 뱃살에도 필적하는 극상의 지방이다!"}}
 {"id":"la-park_fishing_fish-0067-name","data":{"id":"la-park_fishing_fish-0067-name","text":"줄전갱이"}}
 {"id":"la-park_fishing_fish-0068-description","data":{"id":"la-park_fishing_fish-0068-description","text":"부레를 버리고 속도에 특화된 고속 귀공자. 거친 파도로 단련한 육체는 교토의 흰 된장에 절여 구우면 그 진가를 발휘한다. 향긋한 냄새와 함께 당신도 힘이 증폭될 것이다!"}}
@@ -140,16 +164,24 @@
 {"id":"la-park_fishing_fish-0082-name","data":{"id":"la-park_fishing_fish-0082-name","text":"자바리"}}
 {"id":"la-park_fishing_fish-0083-description","data":{"id":"la-park_fishing_fish-0083-description","text":"『심해의 청소부』라는 별명을 가진, 겉모습은 거대한 공벌레. 에너지 절약형 생활을 영위하기도 하는데, 약 5년 동안 단식했다는 기록이 있을 정도다. 발견한다면 그 득도한 모습에 경의를 표하자!"}}
 {"id":"la-park_fishing_fish-0083-name","data":{"id":"la-park_fishing_fish-0083-name","text":"대왕구족충"}}
+{"id":"la-park_fishing_fish-0084-description","data":{"id":"la-park_fishing_fish-0084-description","text":"살아 있을 때만 내뿜는 에메랄드 섬광! 버터로 뫼니에르나 호쾌하게 튀겨서 한 입 먹으면 입안 가득 남국의 바닷바람이 퍼진다. 하와이에서는 힘이 세다는 뜻으로 『마히마히』라 불리는 고급 생선이다!"}}
+{"id":"la-park_fishing_fish-0084-name","data":{"id":"la-park_fishing_fish-0084-name","text":"만새기"}}
 {"id":"la-park_fishing_fish-0085-description","data":{"id":"la-park_fishing_fish-0085-description","text":"대형 어류 곁에서 덕을 보는 데다 이름까지 상어 이름을 빌려 쓰는 전갱이목. 회로도 구이로도 지방이 오른 극상의 감칠맛이 넘친다며 일부 낚시꾼들에게 인기 있는 일품!"}}
 {"id":"la-park_fishing_fish-0085-name","data":{"id":"la-park_fishing_fish-0085-name","text":"빨판상어"}}
 {"id":"la-park_fishing_fish-0086-description","data":{"id":"la-park_fishing_fish-0086-description","text":"어류와 파충류로 나뉘며 어류의 일부는 식용 가능. 파충류도 일부 지역에서는 고급 약선 요리에 이용되지만, 독이 있기에 주의해야 한다! 그야말로 바닷속에 숨은 금단의 과실이다!"}}
 {"id":"la-park_fishing_fish-0086-name","data":{"id":"la-park_fishing_fish-0086-name","text":"바다뱀"}}
+{"id":"la-park_fishing_fish-0087-description","data":{"id":"la-park_fishing_fish-0087-description","text":"작은 그림자조차 위협으로 감지해 모습을 숨기는 경계심을 가졌다. 유연한 근육이 구축하는 극상의 식감을 감추고 있지만, 낚아 올리기도 하늘의 별 따기. 그야말로 낚시꾼의 최고 도달점이다!"}}
+{"id":"la-park_fishing_fish-0087-name","data":{"id":"la-park_fishing_fish-0087-name","text":"퍼밋"}}
 {"id":"la-park_fishing_fish-0088-description","data":{"id":"la-park_fishing_fish-0088-description","text":"약 2미터의 거대한 몸으로 시속 50킬로미터를 자랑하는 바닷속의 로켓. 바닷속에서 만나면 인간에게도 냉철한 시선으로 경계하고, 심지어 독의 위험도 있으니… 이 녀석은 스릴 만점이다!"}}
 {"id":"la-park_fishing_fish-0088-name","data":{"id":"la-park_fishing_fish-0088-name","text":"바라쿠다"}}
 {"id":"la-park_fishing_fish-0089-description","data":{"id":"la-park_fishing_fish-0089-description","text":"거대한 망토를 나부끼며 넓은 바다를 자유롭게 춤추는 가오리. 일부 지역에서는 식용으로 쓰이기도 하고, 특히 양 날개의 지느러미를 선호하는데, 튀기면 닭고기와 비슷한 식감이라고 한다."}}
 {"id":"la-park_fishing_fish-0089-name","data":{"id":"la-park_fishing_fish-0089-name","text":"대왕쥐가오리"}}
+{"id":"la-park_fishing_fish-0090-description","data":{"id":"la-park_fishing_fish-0090-description","text":"예리한 창처럼 뻗은 위턱이 특징이며, 거친 파도를 시속 100킬로미터로 돌파한다! 단련한 몸을 호쾌하게 소테나 데리야키로 조리하면 대해원의 에너지를 흡수하는 듯한 감각에 빠진다!"}}
+{"id":"la-park_fishing_fish-0090-name","data":{"id":"la-park_fishing_fish-0090-name","text":"청새치"}}
 {"id":"la-park_fishing_fish-0091-description","data":{"id":"la-park_fishing_fish-0091-description","text":"매우 독특한 망치 모양 머리가 귀여워 보이지만, 실은 고성능이다. 바닷속에 숨은 고동, 미약한 전류도 감지한다. 또한 가라아게, 튀김, 어묵까지 식재료로서도 고성능이다!"}}
 {"id":"la-park_fishing_fish-0091-name","data":{"id":"la-park_fishing_fish-0091-name","text":"귀상어"}}
+{"id":"la-park_fishing_fish-0092-description","data":{"id":"la-park_fishing_fish-0092-description","text":"『하얀 사신』―― 모 상어 영화의 모델로 일약 유명해진, 맞닥뜨린 순간 게임이 종료되는 위험한 녀석! 그 강인한 입에 포착되면 간절한 기도도 소용없다!"}}
+{"id":"la-park_fishing_fish-0092-name","data":{"id":"la-park_fishing_fish-0092-name","text":"백상아리"}}
 {"id":"la-park_fishing_fish-0093-description","data":{"id":"la-park_fishing_fish-0093-description","text":"최대 길이 20미터에 달하는 세계 최대의 물고기. 개체마다 다른 유일무이한 얼룩무늬가 특징. 소형 어류 떼를 이끌고 유유히 헤엄치는 모습은 그야말로 『바다의 왕』이라는 호칭에 어울린다."}}
 {"id":"la-park_fishing_fish-0093-name","data":{"id":"la-park_fishing_fish-0093-name","text":"고래상어"}}
 {"id":"la-park_fishing_fish-0094-description","data":{"id":"la-park_fishing_fish-0094-description","text":"언젠가는 낚아 보고 싶은 꿈의 물고기. 배주름쥐치나 다름없지만 장난기는 그 이상이다. 애교 넘치게 장난을 치는, 미워할 수 없는 말썽꾸러기."}}
@@ -158,5 +190,13 @@
 {"id":"la-park_fishing_fish-0095-name","data":{"id":"la-park_fishing_fish-0095-name","text":"수리검날꽃게"}}
 {"id":"la-park_fishing_fish-0096-description","data":{"id":"la-park_fishing_fish-0096-description","text":"낚시꾼들이 동경하는 물고기. 피에로 모자처럼 화려한 머리가 특징적. 보통은 모래 바닥이나 돌로 위장해 숨어 있으며 이따금 『나 여기 있어~!』라며 갑자기 얼굴을 내밀어 다이버들을 흐뭇하게 한다."}}
 {"id":"la-park_fishing_fish-0096-name","data":{"id":"la-park_fishing_fish-0096-name","text":"광대 프로그피시"}}
+{"id":"la-park_fishing_fish-0097-description","data":{"id":"la-park_fishing_fish-0097-description","text":"칠루스 스타일 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 구름처럼 귀여운 모습이 낚시꾼들의 마음을 사로잡아 낚아 올린 사진도 SNS에서 자주 볼 수 있다."}}
+{"id":"la-park_fishing_fish-0097-name","data":{"id":"la-park_fishing_fish-0097-name","text":"칠루스 스타일 인형"}}
+{"id":"la-park_fishing_fish-0098-description","data":{"id":"la-park_fishing_fish-0098-description","text":"우파오 같은 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 천진난만한 표정이 힐링된다며 평판이 자자하고, 낚시꾼 중에는 열성적인 컬렉터도 있다고 한다."}}
+{"id":"la-park_fishing_fish-0098-name","data":{"id":"la-park_fishing_fish-0098-name","text":"우파오를 연상시키는 인형"}}
+{"id":"la-park_fishing_fish-0099-description","data":{"id":"la-park_fishing_fish-0099-description","text":"좌원 느낌이 나는 인형. 이유는 모르지만, 이따금 낚을 수 있다는 모양이다. 실크 모자와 멋진 수염이 위엄 있게 보이며, 운 좋게 낚는다면 장식용으로 즐기자!"}}
+{"id":"la-park_fishing_fish-0099-name","data":{"id":"la-park_fishing_fish-0099-name","text":"좌원 느낌이 나는 인형"}}
+{"id":"la-park_fishing_fish-0100-description","data":{"id":"la-park_fishing_fish-0100-description","text":"드물게 낚을 수 있는 황금 도미. 그 희소성 때문에 고액으로 거래되지만, 식용으로는 조림이나 튀김에도 맞지 않고… 입에 넣으면 서걱거린다고 한다."}}
+{"id":"la-park_fishing_fish-0100-name","data":{"id":"la-park_fishing_fish-0100-name","text":"골든스내퍼"}}
 {"id":"la-park_fishing_fish-item-facility-area_a03-002-1-description","data":{"id":"la-park_fishing_fish-item-facility-area_a03-002-1-description","text":"표류 금속"}}
 {"id":"la-park_fishing_fish-item-facility-area_a03-002-1-name","data":{"id":"la-park_fishing_fish-item-facility-area_a03-002-1-name","text":"표류 금속"}}
