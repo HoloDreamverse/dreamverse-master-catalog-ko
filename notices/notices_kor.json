@@ -99,17 +99,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-normal-010",
-     "title": "포인트 랠리 이벤트「동심을 설레게 하는 Twinkle Night」 개최!",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c2d003c5c87bdb565eaf17933f47e4feee56754e6927983cd3aa5f56c99dd252/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-normal-010",
-     "start_time": 1795662000000,
-     "start_time_utc": "2026-11-26T03:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-mission-shogi_celebration-261125",
      "title": "둥실둥실 파이트 개막 기념 미션 개최!",
      "type": 4,
