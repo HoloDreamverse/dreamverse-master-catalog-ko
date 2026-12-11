@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-birthday-chr-03009-261212",
+     "title": "Happy Birthday! 코보 카나에루",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/577d5d8f70576a89c5c4a7c3323ea7ae70164840d19b5dbdae0b88da19c52f49/index.html",
+     "banner_asset_id": "img_banner_full_birthday-chr-03009-261212",
+     "start_time": 1797001200000,
+     "start_time_utc": "2026-12-11T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "Your Present, Me♡ 뽑기 개최!",
      "type": 1,
