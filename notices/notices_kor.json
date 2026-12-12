@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-birthday-chr-00010-261213",
+     "title": "Happy Birthday! 나키리 아야메",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ae488df93536c4aa2d5112cc4ba3000dc77d0a3077b57822e5f4fb339a9c25ec/index.html",
+     "banner_asset_id": "img_banner_full_birthday-chr-00010-261213",
+     "start_time": 1797087600000,
+     "start_time_utc": "2026-12-12T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-birthday-chr-03009-261212",
      "title": "Happy Birthday! 코보 카나에루",
      "type": 6,
@@ -327,17 +338,6 @@
      "banner_asset_id": "img_banner_full_hololive-pass-release",
      "start_time": 1784772000000,
      "start_time_utc": "2026-07-23T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-common-001",
-     "title": "holo드림 뽑기 개최",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/40e5c73aa767353696758be127a7836a7789fc5a077e31621e1fdce73aa799e2/index.html",
-     "banner_asset_id": "img_banner_full_gacha-common-001",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": ""
     }
    ]
