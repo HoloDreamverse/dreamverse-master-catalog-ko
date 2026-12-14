@@ -44,17 +44,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-music-release-261201",
-     "title": "악곡 「HEADSHOT」 추가!",
-     "type": 5,
-     "type_name": "music_update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c0dbe298334435972a5919b9a9bca5e0ea023f6e6bd56816751bc0ea0942cbd2/index.html",
-     "banner_asset_id": "img_banner_full_music-release-m0726",
-     "start_time": 1796126400000,
-     "start_time_utc": "2026-12-01T12:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "신규 미니 게임 「둥실둥실 파이트」 개막!",
      "type": 3,
