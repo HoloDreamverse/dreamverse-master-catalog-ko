@@ -11,6 +11,28 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-gacha-pickup-261216-pre",
+     "title": "【예고】빛나는☆Illuminated Holiday 뽑기 개최!",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c17b638757ecdb35f6c67c402cc8d8a245a782ac4081c01e9fe59605744aac47/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261216",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-relay-005-pre",
+     "title": "【예고】스포트라이트 이벤트「겨울 하늘로 이어지는, 하얀 입김」 개최!",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6f23defa1f73470e4aead93e746217172c7b69b6abbcc8c98484b884c67e5a58/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "Your Present, Me♡ 뽑기 개최!",
      "type": 1,
