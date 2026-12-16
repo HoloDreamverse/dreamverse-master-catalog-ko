@@ -22,6 +22,17 @@
      "external_url": ""
     },
     {
+     "id": "notice-news-music-release-261216",
+     "title": "신곡 「Heart＆Peace」 추가!",
+     "type": 5,
+     "type_name": "music_update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6a5ed6b9cd37f45675dc03a980fd05b25453dce2a550f9f00005f39d2bbd861d/index.html",
+     "banner_asset_id": "img_banner_full_music-release-m0553",
+     "start_time": 1797422400000,
+     "start_time_utc": "2026-12-16T12:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-marathon_event-relay-005",
      "title": "스포트라이트 이벤트「겨울 하늘로 이어지는, 하얀 입김」 개최!",
      "type": 2,
@@ -418,6 +429,17 @@
      "start_time": 1784685600000,
      "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": "https://discord.gg/hololive-dreams"
+    },
+    {
+     "id": "notice-pr-area3_goods_sale",
+     "title": "",
+     "type": 0,
+     "type_name": "unknown",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/63687b02e59d4d6a77585c5fc3280c81e0d47a4a4dbf3155b24b3e33a27154bc/index.html",
+     "banner_asset_id": "img_banner_full_sub-area3-goods-sale",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": "https://shop.hololivepro.com/en/pages/hololive-dreams-store"
     }
    ]
   }

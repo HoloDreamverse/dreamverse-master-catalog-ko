@@ -58,8 +58,8 @@
       "sha256": "b0110790db8c6533824291f8509d0a9f270425e65c24204804d43ec161d37035"
     },
     "master/data/LangCharacterVoice_Kor.jsonl": {
-      "bytes": 4946843,
-      "sha256": "3bb93d38a3cc340025dfb21714816e8df337c3ce4dfe066bcdf15cdc1a22fc9d"
+      "bytes": 4946830,
+      "sha256": "347bfc124a4a532c18bb9cbcd6db993d697573a2d8f510228dd25a9668797338"
     },
     "master/data/LangCharacter_Kor.jsonl": {
       "bytes": 57451,
@@ -334,12 +334,12 @@
       "sha256": "8e9c78a17436e25b2133366331eb70b856a366b46fdbc2ad1e0a8e19f87eda17"
     },
     "master/data/LangMusicMv_Kor.jsonl": {
-      "bytes": 19464,
-      "sha256": "673339096d0d87daa64a23ed7794e4c4e3598b0040b65e9ce4be82eed729909b"
+      "bytes": 19561,
+      "sha256": "1d86b10a2f3cfbd6506a695144ccff150be21ff55fd6890fc54871ea38eb5e25"
     },
     "master/data/LangMusic_Kor.jsonl": {
-      "bytes": 259500,
-      "sha256": "05b46e504730b4285050cc4ec3767a35e738a26beecd78c6b83d9135b9785275"
+      "bytes": 260437,
+      "sha256": "97d6ae9d25b41b353af8ec128631c1d305eedd796a91b55c5d7111d639440da1"
     },
     "master/data/LangParkAccessory_Kor.jsonl": {
       "bytes": 22498,
@@ -398,8 +398,8 @@
       "sha256": "c287213b1f577c9b34ab56e1d91cd2e3ad71d6320e7b84646945a7e5f4b4489f"
     },
     "master/data/LangParkTalk_Kor.jsonl": {
-      "bytes": 941426,
-      "sha256": "607e11241317821db8ed0ab3751e8ed29b81ffe4ab614fdd051fa2d3d9ac279e"
+      "bytes": 941423,
+      "sha256": "34115ea3b169e00efce67c99eab5c9d302c3b3088571f46d238e94fe12d68fba"
     },
     "master/data/LangParkTargetMapping_Kor.jsonl": {
       "bytes": 5429,
@@ -483,7 +483,7 @@
     },
     "master/data/LangTipsDetail_Kor.jsonl": {
       "bytes": 125852,
-      "sha256": "3e8d397ad2d91b6c6bca3813ef0f07ad11ddf8f260bc72529c581cef38db13b3"
+      "sha256": "c72e31eada5d6899c882bd480e3eb4b99d2d7ccb1cd559cfbe923b8d205d93b9"
     },
     "master/data/LangTips_Kor.jsonl": {
       "bytes": 24462,
@@ -508,11 +508,11 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "kor",
-  "masterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
+  "masterVersion": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
   "notices": {
     "notices/notices_kor.json": {
-      "bytes": 17315,
-      "sha256": "2f839dcb5d4a031e7d2b25e0046a18fa80a8b831b9d220c2ae8d68c0aa691516"
+      "bytes": 18290,
+      "sha256": "88145bf3bf89e0fd588096bf64b8c58e28df77de57278f7ac791b01dcc5f2084"
     }
   },
   "region": "jp",

@@ -1,0 +1,210 @@
+{
+  "currentVersion": "8e0305397f9a",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-03006_04012-to-03006",
+              "text": "Attention please! \uadf8\uc57c\ub9d0\ub85c \uce74\uc624\uc2a4\uc57c!"
+            },
+            "id": "la-text_cv-live_dial_chr-03006_04012-to-03006"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_character-profile",
+              "text": "Attention please! \uc800\ub294 hololive ID 2\uae30\uc0dd \ud30c\ubcfc\ub9ac\uc544 \ub808\uc774\ub124\ub77c\uace0 \ud569\ub2c8\ub2e4!"
+            },
+            "id": "la-text_cv-sys_chr-03006_character-profile"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_common-free-09",
+              "text": "Attention please!"
+            },
+            "id": "la-text_cv-sys_chr-03006_common-free-09"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_live-start-001",
+              "text": "Attention please! \uc6b0\ub9ac\uc758 \ub77c\uc774\ube0c\uc5d0 \uc5b4\uc11c \uc640!"
+            },
+            "id": "la-text_cv-sys_chr-03006_live-start-001"
+          }
+        ],
+        "path": "master/data/LangCharacterVoice_Kor.jsonl",
+        "removed": [
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-03006_04012-to-03006",
+              "text": "\uc5b4\ud150\uc158 \ud50c\ub9ac\uc988~! \uadf8\uc57c\ub9d0\ub85c \uce74\uc624\uc2a4\uc57c!"
+            },
+            "id": "la-text_cv-live_dial_chr-03006_04012-to-03006"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_character-profile",
+              "text": "\uc5b4\ud150\uc158 \ud50c\ub9ac\uc988! \uc800\ub294 hololive ID 2\uae30\uc0dd \ud30c\ubcfc\ub9ac\uc544 \ub808\uc774\ub124\ub77c\uace0 \ud569\ub2c8\ub2e4!"
+            },
+            "id": "la-text_cv-sys_chr-03006_character-profile"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_common-free-09",
+              "text": "\uc5b4\ud150\uc158 \ud50c\ub9ac\uc988!"
+            },
+            "id": "la-text_cv-sys_chr-03006_common-free-09"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-sys_chr-03006_live-start-001",
+              "text": "\uc5b4\ud150\uc158 \ud50c\ub9ac\uc988! \uc6b0\ub9ac\uc758 \ub77c\uc774\ube0c\uc5d0 \uc5b4\uc11c \uc640!"
+            },
+            "id": "la-text_cv-sys_chr-03006_live-start-001"
+          }
+        ]
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_mv-m0553-mv-01-description"
+            },
+            "id": "la-music_mv-m0553-mv-01-description"
+          }
+        ],
+        "path": "master/data/LangMusicMv_Kor.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_arranger-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_arranger-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_arranger_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_composer-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_composer_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_lyricist-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_lyricist_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0553",
+              "text": "Heart\uff06Peace"
+            },
+            "id": "la-music_title-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0553",
+              "text": "Heart\uff06Peace"
+            },
+            "id": "la-music_title_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0553",
+              "text": "Takane Lui"
+            },
+            "id": "la-singer_name-m0553"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0553",
+              "text": "TakaneLui"
+            },
+            "id": "la-singer_name_ruby-m0553"
+          }
+        ],
+        "path": "master/data/LangMusic_Kor.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-park_talk-a02-game-photobooth-day-chat-36-03006",
+              "text": "\uac04\ub2e4~\u2026 Attention please\u2606"
+            },
+            "id": "la-park_talk-a02-game-photobooth-day-chat-36-03006"
+          }
+        ],
+        "path": "master/data/LangParkTalk_Kor.jsonl",
+        "removed": [
+          {
+            "data": {
+              "id": "la-park_talk-a02-game-photobooth-day-chat-36-03006",
+              "text": "\uac04\ub2e4~\u2026 \uc5b4\ud150\uc158 \ud50c\ub9ac\uc988\u2606"
+            },
+            "id": "la-park_talk-a02-game-photobooth-day-chat-36-03006"
+          }
+        ]
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_mission-description-5",
+              "text": "<color=#ff3bc8>\uc774\ubca4\ud2b8 \ubcf4\ub108\uc2a4</color>\ub97c \ud65c\uc6a9\ud574 \ub354 \ub9ce\uc740 \uc774\ubca4\ud2b8 \ubc30\uc9c0\ub97c \ud68d\ub4dd\ud558\uc790!\n\n\uc774\ubca4\ud2b8 \ubcf4\ub108\uc2a4\uc5d0\ub294 \ub77c\uc774\ube0c\uc758 \uc774\ubca4\ud2b8 \ubc30\uc9c0 \ud68d\ub4dd\ub7c9\uc774 \uc0c1\uc2b9\ud558\ub294 <color=#ff3bc8>\ud68d\ub4dd \ubcf4\ub108\uc2a4</color>\uac00 \uc788\uc5b4!\n\n\ud68d\ub4dd \ubcf4\ub108\uc2a4\uc5d0\ub294 3\uc885\ub958\uac00 \uc788\uc5b4!\n\n\u25bc\uba64\ubc84 \ubcf4\ub108\uc2a4\n\u30fb\ub300\uc0c1 \uba64\ubc84\ub97c \ud3b8\uc131\ud574 \ub77c\uc774\ube0c\uc5d0 \ub3c4\uc804\ud558\uba74 \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\u25bcholo\uba64 \ubcf4\ub108\uc2a4\n\u30fb\ub300\uc0c1 holo\uba64\uc758 \uba64\ubc84\ub97c \ud3b8\uc131\ud574 \ub77c\uc774\ube0c\uc5d0 \ub3c4\uc804\ud558\uba74 \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\u25bc\uac1c\ud654 \ubcf4\ub108\uc2a4\n\u30fb\ud3b8\uc131\ud55c \uba64\ubc84\uc758 \uac1c\ud654 \uc0c1\ud669\uc5d0 \ub530\ub77c \ub77c\uc774\ube0c \ub3c4\uc804 \uc2dc \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\ub610\ud55c, \uc774\ubca4\ud2b8 \ubcf4\ub108\uc2a4\uc5d0\ub294 \ubbf8\ub2c8 \uac8c\uc784\uc758 \uc774\ubca4\ud2b8 \ubc30\uc9c0 \ud68d\ub4dd\ub7c9\uc774 \uc0c1\uc2b9\ud558\ub294 \ubcf4\ub108\uc2a4\ub3c4 \uc788\uc5b4!\n\n\u25bc\ubbf8\ub2c8 \uac8c\uc784 \ubcf4\ub108\uc2a4\n\u30fb\ub300\uc0c1 \ubbf8\ub2c8 \uac8c\uc784\uc5d0 \ub3c4\uc804\ud558\uba74 \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\u25bc\uba64\ubc84 \ubcf4\ub108\uc2a4\n\u30fb\ub300\uc0c1 \uba64\ubc84\ub97c \ubcf4\uc720\ud558\uae30\ub9cc \ud574\ub3c4 \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\u203b\uc790\uc138\ud55c \ub0b4\uc6a9\uc740 [\uc774\ubca4\ud2b8]\u2192[\uc774\ubca4\ud2b8 \ubcf4\ub108\uc2a4]\ub97c \ud655\uc778\ud558\uc2dc\uae30 \ubc14\ub78d\ub2c8\ub2e4."
+            },
+            "id": "la-tips-hint-marathon_mission-description-5"
+          }
+        ],
+        "path": "master/data/LangTipsDetail_Kor.jsonl",
+        "removed": [
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_mission-description-5",
+              "text": "<color=#ff3bc8>\uc774\ubca4\ud2b8 \ubcf4\ub108\uc2a4</color>\ub97c \ud65c\uc6a9\ud574 \ub354 \ub9ce\uc740 \uc774\ubca4\ud2b8 \ubc30\uc9c0\ub97c \ud68d\ub4dd\ud558\uc790!\n\n\uc774\ubca4\ud2b8 \ubcf4\ub108\uc2a4\uc5d0\ub294 \ub77c\uc774\ube0c\uc758 \uc774\ubca4\ud2b8 \ubc30\uc9c0 \ud68d\ub4dd\ub7c9\uc774 \uc0c1\uc2b9\ud558\ub294 <color=#ff3bc8>\ud68d\ub4dd \ubcf4\ub108\uc2a4</color>\uac00 \uc788\uc5b4!\n\n\ud68d\ub4dd \ubcf4\ub108\uc2a4\uc5d0\ub294 3\uc885\ub958\uac00 \uc788\uc5b4!\n\n\u25bc\uba64\ubc84 \ubcf4\ub108\uc2a4\n\u30fb\ub300\uc0c1 \uba64\ubc84\ub97c \ud3b8\uc131\ud574 \ub77c\uc774\ube0c\uc5d0 \ub3c4\uc804\ud558\uba74 \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\u25bcholo\uba64 \ubcf4\ub108\uc2a4\n\u30fb\ub300\uc0c1 holo\uba64\uc758 \uba64\ubc84\ub97c \ud3b8\uc131\ud574 \ub77c\uc774\ube0c\uc5d0 \ub3c4\uc804\ud558\uba74 \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\u25bc\uac1c\ud654 \ubcf4\ub108\uc2a4\n\u30fb\ud3b8\uc131\ud55c \uba64\ubc84\uc758 \uac1c\ud654 \uc0c1\ud669\uc5d0 \ub530\ub77c \ub77c\uc774\ube0c \ub3c4\uc804 \uc2dc \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\ub610\ud55c, \uc774\ubca4\ud2b8 \ubcf4\ub108\uc2a4\uc5d0\ub294 \ubbf8\ub2c8 \uac8c\uc784\uc758 \uc774\ubca4\ud2b8 \ubc30\uc9c0 \ud68d\ub4dd\ub7c9\uc774 \uc0c1\uc2b9\ud558\ub294 \ubcf4\ub108\uc2a4\uac00 \uc788\uc5b4!\n\n\u25bc\ubbf8\ub2c8 \uac8c\uc784 \ubcf4\ub108\uc2a4\n\u30fb\ub300\uc0c1 \ubbf8\ub2c8 \uac8c\uc784\uc5d0 \ub3c4\uc804\ud558\uba74 \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\u25bc\uba64\ubc84 \ubcf4\ub108\uc2a4\n\u30fb\ub300\uc0c1 \uba64\ubc84\ub97c \ubcf4\uc720\ud558\uae30\ub9cc \ud574\ub3c4 \ud68d\ub4dd\ub7c9 \uc0c1\uc2b9\n\n\u203b\uc790\uc138\ud55c \ub0b4\uc6a9\uc740 [\uc774\ubca4\ud2b8]\u2192[\uc774\ubca4\ud2b8 \ubcf4\ub108\uc2a4]\ub97c \ud655\uc778\ud558\uc2dc\uae30 \ubc14\ub78d\ub2c8\ub2e4."
+            },
+            "id": "la-tips-hint-marathon_mission-description-5"
+          }
+        ]
+      },
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "c5d099e9ef3e",
+  "schemaVersion": 2
+}
