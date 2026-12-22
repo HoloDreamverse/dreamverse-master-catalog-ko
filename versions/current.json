@@ -4,10 +4,10 @@
   "filesManifest": {
     "bytes": 20858,
     "path": "master/files.json",
-    "sha256": "3a5a8a307c304074e7d0838ab57291d053a26464648e0f2c54f53edf4aa771ca"
+    "sha256": "b77f2ee7591dc559e434eb20564f0e1d0eb41caa93d26405730e66e8650a4295"
   },
   "lang": "kor",
-  "masterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
+  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
   "package": null,
   "region": "jp"
 }

@@ -1,6 +1,6 @@
 {
   "region": "jp",
-  "masterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
+  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
   "lang": "kor",
   "langOnly": true,
   "packCount": 126,
@@ -933,11 +933,11 @@
     },
     {
       "type": "LangMusic_Kor",
-      "fileName": "ca029f870ad0fc7885e5a271a1cad50ab8aafb0b33d3eeed3ade7b2198b39d2a",
-      "rawPath": "ca029f870ad0fc7885e5a271a1cad50ab8aafb0b33d3eeed3ade7b2198b39d2a",
+      "fileName": "6c50fc0cb59d775656533e97029e9782a4f72d833bdea757fe08bf47b5dd3cf4",
+      "rawPath": "6c50fc0cb59d775656533e97029e9782a4f72d833bdea757fe08bf47b5dd3cf4",
       "fileSize": 311296,
-      "rawSha256": "0880bd487ee948a5cb2ee2a7fc7dc33d9e60e32d16326165f752a1136ba0287d",
-      "rowCount": 2617,
+      "rawSha256": "30acaca8b643717d6a1225e022ccd41905adefb9ed0d3c949690724dc20cfb4a",
+      "rowCount": 2627,
       "schemaFound": true,
       "output": "data/LangMusic_Kor.jsonl",
       "status": "ok"
