@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-info-stream-152",
+     "title": "holodori 공식 특별 방송 방영 결정!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/fada36dad8292e2679cc0debc4dfd5762d15448b8f35393e3c737993ad9433f2/index.html",
+     "banner_asset_id": "img_banner_full_info-stream-152",
+     "start_time": 1797937200000,
+     "start_time_utc": "2026-12-22T11:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-shop-membership-261222-pre",
      "title": "【예고】 멤버십에 「이모티콘」 추가!",
      "type": 4,
