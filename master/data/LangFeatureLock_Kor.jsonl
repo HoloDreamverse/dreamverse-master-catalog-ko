@@ -14,10 +14,12 @@
 {"id":"la-feature_lock-friend-title","data":{"id":"la-feature_lock-friend-title","text":"친구"}}
 {"id":"la-feature_lock-gacha-title","data":{"id":"la-feature_lock-gacha-title","text":"뽑기"}}
 {"id":"la-feature_lock-jump_rope-title","data":{"id":"la-feature_lock-jump_rope-title","text":"줄넘기"}}
+{"id":"la-feature_lock-live-negative-scroll-speed","data":{"id":"la-feature_lock-live-negative-scroll-speed","text":"개방 조건: 12/26 11:00"}}
 {"id":"la-feature_lock-live-title","data":{"id":"la-feature_lock-live-title","text":"라이브"}}
 {"id":"la-feature_lock-live_tower-description","data":{"id":"la-feature_lock-live_tower-description","text":"개방 조건: 구역 퀘스트 「꿈의 스테이지로! 미션 개시」클리어"}}
 {"id":"la-feature_lock-live_tower-title","data":{"id":"la-feature_lock-live_tower-title","text":"챌린지 라이브"}}
 {"id":"la-feature_lock-menu-title","data":{"id":"la-feature_lock-menu-title","text":"메뉴"}}
+{"id":"la-feature_lock-mini-game-trial-play","data":{"id":"la-feature_lock-mini-game-trial-play","text":"개방 조건: 메인 퀘스트 1장 4화 클리어"}}
 {"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","data":{"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","text":"메가 스피어 코인 교환소"}}
 {"id":"la-feature_lock-mission_pass-description","data":{"id":"la-feature_lock-mission_pass-description","text":"개방 조건: 메인 퀘스트 5화 클리어"}}
 {"id":"la-feature_lock-mission_pass-title","data":{"id":"la-feature_lock-mission_pass-title","text":"미션 패스"}}
@@ -59,5 +61,11 @@
 {"id":"la-feature_lock-splash_ball","data":{"id":"la-feature_lock-splash_ball","text":"스플래시 볼"}}
 {"id":"la-feature_lock-story-title","data":{"id":"la-feature_lock-story-title","text":"시어터"}}
 {"id":"la-feature_lock-work-title","data":{"id":"la-feature_lock-work-title","text":"Holo워크"}}
+{"id":"la-feature_lock_desc-chase","data":{"id":"la-feature_lock_desc-chase","text":"개방 조건: 1장 구역 퀘스트 「어둠의 파티, 불꽃 튀는 추격」 클리어"}}
+{"id":"la-feature_lock_desc-circuit","data":{"id":"la-feature_lock_desc-circuit","text":"개방 조건: 메인 퀘스트 2장 2화 클리어"}}
+{"id":"la-feature_lock_desc-combo_card_game","data":{"id":"la-feature_lock_desc-combo_card_game","text":"개방 조건: 메인 퀘스트 2장 8화 클리어"}}
+{"id":"la-feature_lock_desc-cooking_puzzle","data":{"id":"la-feature_lock_desc-cooking_puzzle","text":"개방 조건: 메인 퀘스트 1장 11화 클리어"}}
+{"id":"la-feature_lock_desc-shogi","data":{"id":"la-feature_lock_desc-shogi","text":"개방 조건: 3장 구역 퀘스트 「물에 둥둥 떠서 렛츠 파이트!」 클리어"}}
+{"id":"la-feature_lock_desc-splash_ball","data":{"id":"la-feature_lock_desc-splash_ball","text":"개방 조건: 메인 퀘스트 3장 8화 클리어"}}
 {"id":"la-tips-exchange-area02-training-item-title","data":{"id":"la-tips-exchange-area02-training-item-title","text":"재료 변환소"}}
 {"id":"la-tips-park-character-shop-area02-hair-accessory-title","data":{"id":"la-tips-park-character-shop-area02-hair-accessory-title","text":"실크 모자 상점"}}
