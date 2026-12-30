@@ -209,17 +209,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-music-release-261216",
-     "title": "신곡 「Heart＆Peace」 추가!",
-     "type": 5,
-     "type_name": "music_update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6a5ed6b9cd37f45675dc03a980fd05b25453dce2a550f9f00005f39d2bbd861d/index.html",
-     "banner_asset_id": "img_banner_full_music-release-m0553",
-     "start_time": 1797422400000,
-     "start_time_utc": "2026-12-16T12:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "신규 미니 게임 「둥실둥실 파이트」 개막!",
      "type": 3,
@@ -336,6 +325,17 @@
      "type_name": "update",
      "detail_url": "https://static.game-hololive-dreams.com/html/notice/7fbd3a660d775a43dc2c4d8e854f6d3d985cc01d1eaa1fe1dd9c67066780c378/index.html",
      "banner_asset_id": "img_banner_full_minigame-chase-260828",
+     "start_time": 1787882400000,
+     "start_time_utc": "2026-08-28T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-260828",
+     "title": "Ver.1.1.0 업데이트 안내",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6a5b0cc955ad2bcc36edbd7378c7e7383d66b8bfa5001d0b26df770015ba1ed6/index.html",
+     "banner_asset_id": "img_banner_full_update-info",
      "start_time": 1787882400000,
      "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""

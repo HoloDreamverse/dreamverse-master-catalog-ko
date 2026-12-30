@@ -507,8 +507,8 @@
   "masterVersion": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
   "notices": {
     "notices/notices_kor.json": {
-      "bytes": 19491,
-      "sha256": "0ca2a05b2382d2d1525c3d2cb51a32aecdd6994654fd2c505aa78318008b80c7"
+      "bytes": 19470,
+      "sha256": "23663444dc26fef957fe4aa223651887803fb61153e5f4baacb889d28769e9e6"
     }
   },
   "region": "jp",
