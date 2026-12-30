@@ -220,17 +220,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-relay-005",
-     "title": "스포트라이트 이벤트「겨울 하늘로 이어지는, 하얀 입김」 개최!",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2f1ccab0b32bd4f6998734dde30748a264c7c63be5eb87d139a0bff45c33a7fa/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
-     "start_time": 1797418800000,
-     "start_time_utc": "2026-12-16T11:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "신규 미니 게임 「둥실둥실 파이트」 개막!",
      "type": 3,
@@ -338,6 +327,17 @@
      "banner_asset_id": "img_banner_full_update-info",
      "start_time": 1788919200000,
      "start_time_utc": "2026-09-09T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-chase",
+     "title": "신규 미니 게임 「어둠 속 추적」 개막!",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7fbd3a660d775a43dc2c4d8e854f6d3d985cc01d1eaa1fe1dd9c67066780c378/index.html",
+     "banner_asset_id": "img_banner_full_minigame-chase-260828",
+     "start_time": 1787882400000,
+     "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
     }
    ]
