@@ -1,6 +1,6 @@
 {
   "region": "jp",
-  "masterVersion": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
+  "masterVersion": "13f35b3818af76ec18a915cd910c7de6f785913b69b84bc6a24c0cca60dfa45a",
   "lang": "kor",
   "langOnly": true,
   "packCount": 125,
@@ -911,22 +911,22 @@
     },
     {
       "type": "LangMusicMv_Kor",
-      "fileName": "0228e9d604d6f7ee4a04a19881668697d0952303d879c2b44b5f967bb337c6bc",
-      "rawPath": "0228e9d604d6f7ee4a04a19881668697d0952303d879c2b44b5f967bb337c6bc",
+      "fileName": "81d105aa7381a03c9c8a8fa534eaead578a537f50006bfcb00e6f010e3b2d925",
+      "rawPath": "81d105aa7381a03c9c8a8fa534eaead578a537f50006bfcb00e6f010e3b2d925",
       "fileSize": 45056,
-      "rawSha256": "8af9994ddc61951d79e14535d463ed485ee08e4b3fd819ce7efc2ba569ad4283",
-      "rowCount": 207,
+      "rawSha256": "5c082457d801142791aa188b14a60b1aebe0280c78078b69784d30c78e780d39",
+      "rowCount": 210,
       "schemaFound": true,
       "output": "data/LangMusicMv_Kor.jsonl",
       "status": "ok"
     },
     {
       "type": "LangMusic_Kor",
-      "fileName": "6e217cad6c85fb5a4b1855ad97be686551c8bc0d9078d2181c59b6d191ad5001",
-      "rawPath": "6e217cad6c85fb5a4b1855ad97be686551c8bc0d9078d2181c59b6d191ad5001",
+      "fileName": "90f31a1f90125214870234e561e74e78a1f9ec241ec69f037f408f195cf1213a",
+      "rawPath": "90f31a1f90125214870234e561e74e78a1f9ec241ec69f037f408f195cf1213a",
       "fileSize": 315392,
-      "rawSha256": "f06b245cdabfdece906961360e76fa036e751bbf0942137de644f1d6976b5cbc",
-      "rowCount": 2667,
+      "rawSha256": "52b0d3a85de153bdb3a518f9cf6df257e3b104ec9e7cac4eaf8a93cfae71dafb",
+      "rowCount": 2697,
       "schemaFound": true,
       "output": "data/LangMusic_Kor.jsonl",
       "status": "ok"

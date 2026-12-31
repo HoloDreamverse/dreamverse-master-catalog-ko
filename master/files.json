@@ -330,12 +330,12 @@
       "sha256": "8e9c78a17436e25b2133366331eb70b856a366b46fdbc2ad1e0a8e19f87eda17"
     },
     "master/data/LangMusicMv_Kor.jsonl": {
-      "bytes": 20143,
-      "sha256": "a1f5b983384f23561bcf31d610fbd9df6f7ca136a88d6b78e470031e320768c2"
+      "bytes": 20434,
+      "sha256": "11fbbf4168d29ecf304c374f4daf3857301764d64b97d4a920d4bd5aa4b13596"
     },
     "master/data/LangMusic_Kor.jsonl": {
-      "bytes": 265375,
-      "sha256": "642326a8466d5679827a6d6718e75446442cfa21bb7739e468886501ae2e759b"
+      "bytes": 268283,
+      "sha256": "8d56a5bdb60dbec6a08f6ef3aba07701438a2a0475fa5ae1eb92a4512fc9aa87"
     },
     "master/data/LangParkAccessory_Kor.jsonl": {
       "bytes": 22498,
@@ -504,7 +504,7 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "kor",
-  "masterVersion": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
+  "masterVersion": "13f35b3818af76ec18a915cd910c7de6f785913b69b84bc6a24c0cca60dfa45a",
   "notices": {
     "notices/notices_kor.json": {
       "bytes": 19470,
