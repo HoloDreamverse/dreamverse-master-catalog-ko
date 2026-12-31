@@ -11,6 +11,50 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-login_bonus-event-270101",
+     "title": "신년 특별 로그인 보너스 개최!",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/21bae6d69b2cb76d9882619ddf5c188473ca5ed93213326de1377199a24b2afa/index.html",
+     "banner_asset_id": "img_banner_full_login-bonus-event-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-rockon-270101",
+     "title": "신년! 1명 ★5 확정 록온 뽑기 개최!",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5045edd90cb5c94bdecda08d8e1fd4b1a067c28eeebfbeeb32f999ac67934835/index.html",
+     "banner_asset_id": "img_banner_full_gacha-rockon-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-music-campaign-270101",
+     "title": "신년 악곡 추가 캠페인 개최!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0396359717c70ccbbf8c848439226b874b09e715de49aea36e82ae8c6ed13c33/index.html",
+     "banner_asset_id": "img_banner_full_info-music-campaign-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-pack-new_year-270101",
+     "title": "신년을 기념해 기간 한정 패키지 등장!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2205c14d139776b4293291cfefb23196b788c2ef55348e2564d018987877ff9d/index.html",
+     "banner_asset_id": "img_banner_full_shop-pack-new-year-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261226",
      "title": "노래하고 춤추는♪ Dreaming Idol 뽑기 개최!",
      "type": 1,
@@ -294,50 +338,6 @@
      "banner_asset_id": "img_banner_full_area-a03",
      "start_time": 1790647200000,
      "start_time_utc": "2026-09-29T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260929",
-     "title": "Ver.1.2.0 업데이트 안내",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/9be72419d6b5054d2b0dc7a0adb7877a82f546d874f4d388b822fb76601766f7/index.html",
-     "banner_asset_id": "img_banner_full_update-area03",
-     "start_time": 1790647200000,
-     "start_time_utc": "2026-09-29T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260909",
-     "title": "Ver.1.1.1 업데이트 안내",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/b79c51601436adac672d954718c9cfeb53ff957fb1295664a57b6e2b83b69710/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1788919200000,
-     "start_time_utc": "2026-09-09T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-chase",
-     "title": "신규 미니 게임 「어둠 속 추적」 개막!",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7fbd3a660d775a43dc2c4d8e854f6d3d985cc01d1eaa1fe1dd9c67066780c378/index.html",
-     "banner_asset_id": "img_banner_full_minigame-chase-260828",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260828",
-     "title": "Ver.1.1.0 업데이트 안내",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6a5b0cc955ad2bcc36edbd7378c7e7383d66b8bfa5001d0b26df770015ba1ed6/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
     }
    ]
